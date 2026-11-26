@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 760" width="880" height="760" role="img" aria-label="Nguyen Huy Hoang - Retro OS GitHub Profile">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 888" width="880" height="888" role="img" aria-label="Nguyen Huy Hoang - Retro OS GitHub Profile">
   <title>Nguyễn Huy Hoàng — Retro OS Profile</title>
 
   <defs>
     <!-- Rounded outer canvas clip -->
     <clipPath id="canvasClip">
-      <rect x="0" y="0" width="880" height="760" rx="18" ry="18" />
+      <rect x="0" y="0" width="880" height="888" rx="18" ry="18" />
     </clipPath>
 
     <!-- Floating WWW.ABOUT.ME window clip -->
@@ -12,14 +12,9 @@
       <rect x="326" y="104" width="512" height="282" rx="16" ry="16" />
     </clipPath>
 
-    <!-- Skills marquee viewport clip -->
-    <clipPath id="skillsClip">
-      <rect x="72" y="560" width="468" height="58" rx="4" />
-    </clipPath>
-
     <!-- QR scanner clip -->
     <clipPath id="qrClip">
-      <rect x="602" y="611" width="90" height="90" rx="2" />
+      <rect x="600" y="675" width="90" height="90" rx="2" />
     </clipPath>
 
     <!-- Windows XP Bliss Sky Gradient -->
@@ -56,7 +51,7 @@
       <stop offset="100%" stop-color="#1E529B" />
     </linearGradient>
 
-    <!-- Instagram-style vibrant badge gradient -->
+    <!-- Instagram vibrant badge gradient -->
     <linearGradient id="instaGrad" x1="0%" y1="100%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FEDA75" />
       <stop offset="28%" stop-color="#FA7E1E" />
@@ -65,22 +60,12 @@
       <stop offset="100%" stop-color="#4F5BD5" />
     </linearGradient>
 
-    <!-- Soft white fade edges for Skills marquee -->
-    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
-    </linearGradient>
-    <linearGradient id="fadeRight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1" />
-    </linearGradient>
-
     <!-- Soft blur for fluffy XP clouds -->
     <filter id="cloudBlur" x="-15%" y="-15%" width="130%" height="130%">
       <feGaussianBlur stdDeviation="4.5" />
     </filter>
 
-    <!-- Subtle elevated shadow for floating WWW.ABOUT.ME window -->
+    <!-- Elevated shadow for floating WWW.ABOUT.ME window -->
     <filter id="cardShadow" x="-10%" y="-10%" width="125%" height="130%">
       <feDropShadow dx="4" dy="8" stdDeviation="6" flood-color="#0E2342" flood-opacity="0.32" />
     </filter>
@@ -89,105 +74,6 @@
     <filter id="cursorShadow" x="-25%" y="-25%" width="160%" height="160%">
       <feDropShadow dx="2" dy="3" stdDeviation="2" flood-color="#0C1B33" flood-opacity="0.35" />
     </filter>
-
-    <!-- Reusable Skills Track (12 chunky pixel-bordered tech badges, 672px total width) -->
-    <g id="skillsTrack">
-      <!-- 1. JavaScript (JS) -->
-      <g transform="translate(0, 0)">
-        <rect x="2" y="2" width="44" height="44" rx="5" fill="#111827" />
-        <rect x="5" y="5" width="38" height="38" rx="3" fill="#F7DF1E" />
-        <rect x="7" y="7" width="34" height="34" rx="2" fill="none" stroke="#FFF494" stroke-width="1.5" />
-        <text x="24" y="32" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="20" font-weight="900" fill="#111827">JS</text>
-      </g>
-
-      <!-- 2. Python (Py) -->
-      <g transform="translate(56, 0)">
-        <rect x="2" y="2" width="44" height="44" rx="5" fill="#111827" />
-        <rect x="5" y="5" width="38" height="38" rx="3" fill="#2D5B88" />
-        <rect x="7" y="7" width="34" height="34" rx="2" fill="none" stroke="#6299CE" stroke-width="1.5" />
-        <text x="24" y="32" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="20" font-weight="900" fill="#FFD43B">Py</text>
-      </g>
-
-      <!-- 3. Java (Jv) -->
-      <g transform="translate(112, 0)">
-        <rect x="2" y="2" width="44" height="44" rx="5" fill="#111827" />
-        <rect x="5" y="5" width="38" height="38" rx="3" fill="#C94B1A" />
-        <rect x="7" y="7" width="34" height="34" rx="2" fill="none" stroke="#F59B6A" stroke-width="1.5" />
-        <text x="24" y="32" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="20" font-weight="900" fill="#FFF3E0">Jv</text>
-      </g>
-
-      <!-- 4. Spring Boot (Sp) -->
-      <g transform="translate(168, 0)">
-        <rect x="2" y="2" width="44" height="44" rx="5" fill="#111827" />
-        <rect x="5" y="5" width="38" height="38" rx="3" fill="#4E942A" />
-        <rect x="7" y="7" width="34" height="34" rx="2" fill="none" stroke="#9BE06D" stroke-width="1.5" />
-        <text x="24" y="32" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="20" font-weight="900" fill="#FFFFFF">Sp</text>
-      </g>
-
-      <!-- 5. Tailwind CSS (Tw) -->
-      <g transform="translate(224, 0)">
-        <rect x="2" y="2" width="44" height="44" rx="5" fill="#111827" />
-        <rect x="5" y="5" width="38" height="38" rx="3" fill="#0891B2" />
-        <rect x="7" y="7" width="34" height="34" rx="2" fill="none" stroke="#67E8F9" stroke-width="1.5" />
-        <text x="24" y="32" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="20" font-weight="900" fill="#FFFFFF">Tw</text>
-      </g>
-
-      <!-- 6. MySQL (My) -->
-      <g transform="translate(280, 0)">
-        <rect x="2" y="2" width="44" height="44" rx="5" fill="#111827" />
-        <rect x="5" y="5" width="38" height="38" rx="3" fill="#0B5F7A" />
-        <rect x="7" y="7" width="34" height="34" rx="2" fill="none" stroke="#53B4D1" stroke-width="1.5" />
-        <text x="24" y="32" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="20" font-weight="900" fill="#FFB347">My</text>
-      </g>
-
-      <!-- 7. MongoDB (Mg) -->
-      <g transform="translate(336, 0)">
-        <rect x="2" y="2" width="44" height="44" rx="5" fill="#111827" />
-        <rect x="5" y="5" width="38" height="38" rx="3" fill="#2E7D32" />
-        <rect x="7" y="7" width="34" height="34" rx="2" fill="none" stroke="#81C784" stroke-width="1.5" />
-        <text x="24" y="32" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="20" font-weight="900" fill="#E8F5E9">Mg</text>
-      </g>
-
-      <!-- 8. Redis (Rd) -->
-      <g transform="translate(392, 0)">
-        <rect x="2" y="2" width="44" height="44" rx="5" fill="#111827" />
-        <rect x="5" y="5" width="38" height="38" rx="3" fill="#B91C1C" />
-        <rect x="7" y="7" width="34" height="34" rx="2" fill="none" stroke="#FCA5A5" stroke-width="1.5" />
-        <text x="24" y="32" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="20" font-weight="900" fill="#FFFFFF">Rd</text>
-      </g>
-
-      <!-- 9. Docker (Dk) -->
-      <g transform="translate(448, 0)">
-        <rect x="2" y="2" width="44" height="44" rx="5" fill="#111827" />
-        <rect x="5" y="5" width="38" height="38" rx="3" fill="#1D76C2" />
-        <rect x="7" y="7" width="34" height="34" rx="2" fill="none" stroke="#7CC4FA" stroke-width="1.5" />
-        <text x="24" y="32" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="20" font-weight="900" fill="#FFFFFF">Dk</text>
-      </g>
-
-      <!-- 10. Git (Gt) -->
-      <g transform="translate(504, 0)">
-        <rect x="2" y="2" width="44" height="44" rx="5" fill="#111827" />
-        <rect x="5" y="5" width="38" height="38" rx="3" fill="#DE4C36" />
-        <rect x="7" y="7" width="34" height="34" rx="2" fill="none" stroke="#FBA495" stroke-width="1.5" />
-        <text x="24" y="32" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="20" font-weight="900" fill="#FFFFFF">Gt</text>
-      </g>
-
-      <!-- 11. VS Code (VS) -->
-      <g transform="translate(560, 0)">
-        <rect x="2" y="2" width="44" height="44" rx="5" fill="#111827" />
-        <rect x="5" y="5" width="38" height="38" rx="3" fill="#0066B8" />
-        <rect x="7" y="7" width="34" height="34" rx="2" fill="none" stroke="#62B6FF" stroke-width="1.5" />
-        <text x="24" y="32" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="20" font-weight="900" fill="#FFFFFF">VS</text>
-      </g>
-
-      <!-- 12. Postman (Pm) -->
-      <g transform="translate(616, 0)">
-        <rect x="2" y="2" width="44" height="44" rx="5" fill="#111827" />
-        <rect x="5" y="5" width="38" height="38" rx="3" fill="#E8612A" />
-        <rect x="7" y="7" width="34" height="34" rx="2" fill="none" stroke="#FFBC99" stroke-width="1.5" />
-        <text x="24" y="32" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="20" font-weight="900" fill="#FFFFFF">Pm</text>
-      </g>
-    </g>
   </defs>
 
   <style>
@@ -211,6 +97,19 @@
       fill: #111827;
       letter-spacing: 0.6px;
     }
+    .skill-cat {
+      font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
+      font-size: 11px;
+      font-weight: 900;
+      fill: #224E8C;
+      letter-spacing: 0.6px;
+    }
+    .skill-cap {
+      font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
+      font-size: 9.5px;
+      font-weight: 700;
+      fill: #335584;
+    }
 
     /* Smooth drifting Bliss clouds */
     .cloud-layer-a {
@@ -228,7 +127,7 @@
       100% { transform: translateX(-880px); }
     }
 
-    /* Floating WWW.ABOUT.ME window gentle levitation (always opacity 1) */
+    /* Floating WWW.ABOUT.ME window gentle levitation */
     .about-float {
       animation: windowLevitate 5.4s ease-in-out infinite;
     }
@@ -255,6 +154,15 @@
       50%, 100% { opacity: 0; }
     }
 
+    /* Online status green dot pulse */
+    .status-pulse {
+      animation: statusGlow 2.2s ease-in-out infinite;
+    }
+    @keyframes statusGlow {
+      0%, 100% { transform: scale(1); opacity: 0.7; }
+      50%      { transform: scale(2.1); opacity: 0; }
+    }
+
     /* Pixel cursor nudge + click burst */
     .cursor-move {
       animation: cursorTap 3.6s ease-in-out infinite;
@@ -272,15 +180,6 @@
       74%, 84%           { opacity: 1; transform: scale(1.12); }
     }
 
-    /* Infinite smooth Skills Marquee */
-    .skills-marquee {
-      animation: skillsSlide 17s linear infinite;
-    }
-    @keyframes skillsSlide {
-      0%   { transform: translateX(0px); }
-      100% { transform: translateX(-672px); }
-    }
-
     /* Marching dashed timeline extension */
     .dash-march {
       animation: dashFlow 1.6s linear infinite;
@@ -290,13 +189,23 @@
       100% { stroke-dashoffset: -26; }
     }
 
-    /* Current timeline node pulse (cross-browser transform scale) */
+    /* Current timeline node pulse */
     .node-pulse {
       animation: pulseRing 2.4s ease-out infinite;
     }
     @keyframes pulseRing {
       0%   { transform: scale(1); opacity: 0.78; }
       100% { transform: scale(2.6); opacity: 0; }
+    }
+
+    /* Gentle staggered wave on 4 skill rows */
+    .sk-r1 { animation: rowBreath 4.8s ease-in-out 0.0s infinite; }
+    .sk-r2 { animation: rowBreath 4.8s ease-in-out 0.3s infinite; }
+    .sk-r3 { animation: rowBreath 4.8s ease-in-out 0.6s infinite; }
+    .sk-r4 { animation: rowBreath 4.8s ease-in-out 0.9s infinite; }
+    @keyframes rowBreath {
+      0%, 76%, 100% { transform: translateY(0px); }
+      88%           { transform: translateY(-2.5px); }
     }
 
     /* Cute doodle micro-animations */
@@ -335,63 +244,49 @@
       50%      { transform: translateY(84px); opacity: 0.75; }
       60%      { opacity: 0; }
     }
-
-    /* Language pixel bar gentle shimmer wave (always visible) */
-    .sq-1 { animation: sqWave 4.2s ease-in-out 0.0s infinite; }
-    .sq-2 { animation: sqWave 4.2s ease-in-out 0.16s infinite; }
-    .sq-3 { animation: sqWave 4.2s ease-in-out 0.32s infinite; }
-    .sq-4 { animation: sqWave 4.2s ease-in-out 0.48s infinite; }
-    .sq-5 { animation: sqWave 4.2s ease-in-out 0.64s infinite; }
-    @keyframes sqWave {
-      0%, 72%, 100% { opacity: 1; }
-      84%           { opacity: 0.45; }
-    }
   </style>
 
   <!-- ==================== 1. WINDOWS XP BLISS BACKGROUND ==================== -->
   <g clip-path="url(#canvasClip)">
     <!-- Sky -->
-    <rect x="0" y="0" width="880" height="500" fill="url(#skyGrad)" />
+    <rect x="0" y="0" width="880" height="560" fill="url(#skyGrad)" />
 
-    <!-- Animated Cloud Layer A (drifting right, seamless tile at x and x-880) -->
+    <!-- Animated Cloud Layer A (drifting right) -->
     <g class="cloud-layer-a" filter="url(#cloudBlur)" opacity="0.88">
       <g id="cloudSetA">
-        <!-- Left wispy cloud cluster -->
         <ellipse cx="115" cy="64" rx="108" ry="30" fill="#FFFFFF" />
         <ellipse cx="170" cy="48" rx="74" ry="28" fill="#FFFFFF" />
         <ellipse cx="55" cy="74" rx="68" ry="20" fill="#EEF6FF" />
-        <!-- Mid-right airy cloud -->
         <ellipse cx="560" cy="86" rx="115" ry="26" fill="#FFFFFF" opacity="0.82" />
         <ellipse cx="628" cy="70" rx="66" ry="24" fill="#FFFFFF" opacity="0.9" />
-        <!-- Horizon haze cloud -->
         <ellipse cx="790" cy="195" rx="125" ry="28" fill="#FFFFFF" opacity="0.65" />
       </g>
       <use href="#cloudSetA" x="-880" />
     </g>
 
-    <!-- Animated Cloud Layer B (drifting left slowly for parallax depth) -->
+    <!-- Animated Cloud Layer B (drifting left slowly) -->
     <g class="cloud-layer-b" filter="url(#cloudBlur)" opacity="0.7">
       <g id="cloudSetB">
         <ellipse cx="320" cy="155" rx="95" ry="22" fill="#FFFFFF" />
         <ellipse cx="360" cy="145" rx="58" ry="18" fill="#FFFFFF" />
-        <ellipse cx="110" cy="310" rx="130" ry="26" fill="#FFFFFF" opacity="0.7" />
-        <ellipse cx="760" cy="355" rx="140" ry="24" fill="#FFFFFF" opacity="0.75" />
+        <ellipse cx="110" cy="340" rx="130" ry="26" fill="#FFFFFF" opacity="0.7" />
+        <ellipse cx="760" cy="390" rx="140" ry="24" fill="#FFFFFF" opacity="0.75" />
       </g>
       <use href="#cloudSetB" x="880" />
     </g>
 
-    <!-- Rolling Green Meadow Hills (Bliss vibe) -->
-    <path d="M-10 442 Q190 402 420 448 T890 458 L890 770 L-10 770 Z" fill="url(#hillFarGrad)" />
-    <path d="M-10 495 Q250 452 540 508 T890 520 L890 770 L-10 770 Z" fill="url(#hillNearGrad)" />
-    <ellipse cx="220" cy="520" rx="340" ry="110" fill="url(#sunGlow)" />
+    <!-- Rolling Green Meadow Hills -->
+    <path d="M-10 506 Q190 466 420 512 T890 522 L890 898 L-10 898 Z" fill="url(#hillFarGrad)" />
+    <path d="M-10 564 Q250 520 540 578 T890 590 L890 898 L-10 898 Z" fill="url(#hillNearGrad)" />
+    <ellipse cx="220" cy="606" rx="340" ry="120" fill="url(#sunGlow)" />
   </g>
 
   <!-- ==================== 2. MAIN BROWSER WINDOW ("MY PROFILE") ==================== -->
   <!-- Crisp retro neo-brutalist left + bottom offset shadow -->
-  <rect x="38" y="45" width="744" height="686" rx="4" fill="#152A47" opacity="0.88" />
+  <rect x="38" y="45" width="744" height="814" rx="4" fill="#152A47" opacity="0.88" />
 
   <!-- Main Window Body -->
-  <rect x="46" y="36" width="744" height="686" rx="4" fill="#FFFFFF" stroke="#224E8C" stroke-width="3.5" />
+  <rect x="46" y="36" width="744" height="814" rx="4" fill="#FFFFFF" stroke="#224E8C" stroke-width="3.5" />
 
   <!-- Window Title Bar Divider -->
   <line x1="46" y1="84" x2="790" y2="84" stroke="#224E8C" stroke-width="3.5" />
@@ -409,76 +304,65 @@
   <!-- EDIT HERE: Main Window Title -->
   <text x="418" y="68" text-anchor="middle" class="retro-title" font-size="25" letter-spacing="4">MY PROFILE</text>
 
-  <!-- ==================== 3. LEFT SIDEBAR (SOCIALS, LANGUAGES, LIKINGS) ==================== -->
+  <!-- ==================== 3. LEFT SIDEBAR (SOCIALS, STATUS, LIKINGS) ==================== -->
   <!-- EDIT HERE: Social Handles -->
-  <g transform="translate(72, 102)">
+  <g transform="translate(72, 104)">
     <!-- GitHub Badge -->
     <rect x="0" y="0" width="28" height="28" rx="7" fill="#1B1F24" />
     <path d="M14 5.5c-4.7 0-8.5 3.8-8.5 8.5 0 3.76 2.44 6.95 5.82 8.07.42.08.58-.18.58-.41v-1.45c-2.37.52-2.87-1.14-2.87-1.14-.39-.98-.95-1.24-.95-1.24-.77-.53.06-.52.06-.52.86.06 1.31.88 1.31.88.76 1.3 1.99.93 2.48.71.08-.55.3-.93.54-1.14-1.89-.21-3.88-.95-3.88-4.21 0-.93.33-1.69.88-2.29-.09-.21-.38-1.08.08-2.25 0 0 .72-.23 2.34.87a8.15 8.15 0 0 1 4.26 0c1.62-1.1 2.34-.87 2.34-.87.46 1.17.17 2.04.08 2.25.55.6.88 1.36.88 2.29 0 3.27-1.99 4-3.89 4.2.31.26.58.78.58 1.58v2.34c0 .23.15.5.58.41 3.38-1.12 5.81-4.31 5.81-8.07 0-4.7-3.8-8.5-8.5-8.5z" fill="#FFFFFF" />
-    <text x="40" y="19" class="retro-mono" font-size="13.5" font-weight="700">- HuyHoang2277</text>
+    <text x="38" y="19" class="retro-mono" font-size="13.5" font-weight="700">- HuyHoang2277</text>
 
-    <!-- Social / Instagram Badge -->
+    <!-- Instagram Badge -->
     <g transform="translate(0, 38)">
       <rect x="0" y="0" width="28" height="28" rx="7" fill="url(#instaGrad)" />
       <rect x="5.5" y="5.5" width="17" height="17" rx="4.5" fill="none" stroke="#FFFFFF" stroke-width="2" />
       <circle cx="14" cy="14" r="3.8" fill="none" stroke="#FFFFFF" stroke-width="2" />
       <circle cx="18.8" cy="9.2" r="1.2" fill="#FFFFFF" />
-      <text x="40" y="19" class="retro-mono" font-size="13.5" font-weight="700">- @your_handle</text>
+      <text x="38" y="19" class="retro-mono" font-size="13.5" font-weight="700">- @huy._.hoang._</text>
     </g>
   </g>
 
-  <!-- EDIT HERE: Languages & Progress Bars -->
+  <!-- EDIT HERE: Dev Status -->
   <g transform="translate(72, 198)">
-    <text x="0" y="12" class="retro-title" font-size="20" letter-spacing="1.8">LANGUAGES</text>
-    <line x1="0" y1="19" x2="178" y2="19" stroke="#224E8C" stroke-width="2.5" />
+    <text x="0" y="12" class="retro-title" font-size="20" letter-spacing="1.8">STATUS</text>
+    <line x1="0" y1="19" x2="122" y2="19" stroke="#224E8C" stroke-width="2.5" />
 
-    <!-- Language 1: Vietnamese (5/5) -->
-    <text x="0" y="42" class="retro-mono" font-size="13.5" font-weight="700">Vietnamese</text>
-    <g transform="translate(106, 32)">
-      <rect class="sq-1" x="0"  y="0" width="10" height="10" fill="#224E8C" />
-      <rect class="sq-2" x="15" y="0" width="10" height="10" fill="#224E8C" />
-      <rect class="sq-3" x="30" y="0" width="10" height="10" fill="#224E8C" />
-      <rect class="sq-4" x="45" y="0" width="10" height="10" fill="#224E8C" />
-      <rect class="sq-5" x="60" y="0" width="10" height="10" fill="#224E8C" />
+    <!-- Live green pulsing indicator -->
+    <g transform="translate(8, 39)">
+      <circle cx="0" cy="0" r="4.5" fill="#28CD41" class="status-pulse" />
+      <circle cx="0" cy="0" r="4.2" fill="#28CD41" />
     </g>
+    <text x="20" y="43" class="retro-mono" font-size="12.5" font-weight="700">SE Student @ HaUI</text>
 
-    <!-- Language 2: English (4/5) -->
-    <text x="0" y="65" class="retro-mono" font-size="13.5" font-weight="700">English</text>
-    <g transform="translate(106, 55)">
-      <rect class="sq-1" x="0"  y="0" width="10" height="10" fill="#224E8C" />
-      <rect class="sq-2" x="15" y="0" width="10" height="10" fill="#224E8C" />
-      <rect class="sq-3" x="30" y="0" width="10" height="10" fill="#224E8C" />
-      <rect class="sq-4" x="45" y="0" width="10" height="10" fill="#224E8C" />
-      <rect class="sq-5" x="61" y="1" width="8" height="8" fill="none" stroke="#224E8C" stroke-width="2" />
-    </g>
+    <text x="3" y="63" class="retro-mono" font-size="12.5" font-weight="700">&gt; Focus: Backend Dev</text>
+    <text x="3" y="83" class="retro-mono" font-size="12.5" font-weight="700">&gt; Learning everyday!</text>
   </g>
 
   <!-- EDIT HERE: Likings / Hobbies -->
-  <g transform="translate(72, 294)">
-    <text x="0" y="12" class="retro-title" font-size="22" letter-spacing="1.8">Likings</text>
-    <line x1="0" y1="19" x2="140" y2="19" stroke="#224E8C" stroke-width="2.5" />
+  <g transform="translate(72, 304)">
+    <text x="0" y="12" class="retro-title" font-size="21" letter-spacing="1.8">Likings</text>
+    <line x1="0" y1="19" x2="132" y2="19" stroke="#224E8C" stroke-width="2.5" />
 
     <!-- Music + animated pixel note -->
-    <text x="0" y="47" class="retro-mono" font-size="18" font-weight="700">- Music</text>
-    <g transform="translate(96, 30)">
+    <text x="0" y="44" class="retro-mono" font-size="17" font-weight="700">- Music</text>
+    <g transform="translate(92, 28)">
       <g class="music-bob">
-        <path d="M5 14V4l11-2v10" fill="none" stroke="#111827" stroke-width="2.4" stroke-linejoin="round" />
-        <ellipse cx="3.2" cy="14.5" rx="3.4" ry="2.5" fill="#111827" />
-        <ellipse cx="14.2" cy="12.5" rx="3.4" ry="2.5" fill="#111827" />
+        <path d="M5 13V4l10-2v9" fill="none" stroke="#111827" stroke-width="2.3" stroke-linejoin="round" />
+        <ellipse cx="3.2" cy="13.5" rx="3.2" ry="2.3" fill="#111827" />
+        <ellipse cx="13.2" cy="11.5" rx="3.2" ry="2.3" fill="#111827" />
       </g>
     </g>
 
-    <!-- Coding + playful pixel # -->
-    <text x="0" y="76" class="retro-mono" font-size="18" font-weight="700">- Coding</text>
-    <g transform="translate(106, 61)">
-      <path d="M4 1L2 15 M11 1L9 15 M0 5.5H13.5 M-0.5 10.5H13" stroke="#111827" stroke-width="2.2" stroke-linecap="square" />
+    <!-- Coding + pixel # -->
+    <text x="0" y="71" class="retro-mono" font-size="17" font-weight="700">- Coding</text>
+    <g transform="translate(102, 57)">
+      <path d="M4 1L2 14 M10.5 1L8.5 14 M0 5H13 M-0.5 10H12.5" stroke="#111827" stroke-width="2.1" stroke-linecap="square" />
     </g>
 
     <!-- Gaming + animated pixel Space Invader -->
-    <text x="0" y="105" class="retro-mono" font-size="18" font-weight="700">- Gaming</text>
-    <g transform="translate(104, 88)">
+    <text x="0" y="98" class="retro-mono" font-size="17" font-weight="700">- Gaming</text>
+    <g transform="translate(100, 82)">
       <g class="invader-hop" fill="#111827">
-        <!-- Iconic 11x8 pixel Space Invader scaled 2x -->
         <rect x="4"  y="0"  width="2" height="2" />
         <rect x="16" y="0"  width="2" height="2" />
         <rect x="6"  y="2"  width="2" height="2" />
@@ -499,112 +383,311 @@
     </g>
   </g>
 
-  <!-- ==================== 4. MIDDLE SECTION: TIMELINE & FLOWCHART ==================== -->
-  <!-- EDIT HERE: Education / Journey Timeline -->
+  <!-- ==================== 4. MIDDLE SECTION: EDUCATION TIMELINE & FLOWCHART ==================== -->
+  <!-- EDIT HERE: Education Timeline -->
   <g transform="translate(72, 422)">
     <text x="0" y="18" class="retro-title" font-size="24" letter-spacing="2">EDUCATION</text>
 
-    <!-- Solid timeline line + marching dashed continuation -->
-    <line x1="34" y1="62" x2="366" y2="62" stroke="#224E8C" stroke-width="2" />
-    <line x1="372" y1="62" x2="442" y2="62" stroke="#224E8C" stroke-width="2" stroke-dasharray="7 6" class="dash-march" />
+    <!-- Solid timeline line + marching dashed future extension -->
+    <line x1="78" y1="62" x2="318" y2="62" stroke="#224E8C" stroke-width="2.2" />
+    <line x1="324" y1="62" x2="438" y2="62" stroke="#224E8C" stroke-width="2.2" stroke-dasharray="7 6" class="dash-march" />
 
-    <!-- Node 1 -->
-    <text x="34" y="44" text-anchor="middle" class="retro-mono" font-size="11.5" font-weight="700">2020</text>
-    <circle cx="34" cy="62" r="5.5" fill="#FFFFFF" stroke="#224E8C" stroke-width="2.4" />
-    <text x="34" y="84" text-anchor="middle" class="retro-mono" font-size="10.5" font-weight="700">HIGH SCHOOL</text>
+    <!-- Node 1: High School (2020 - 2023) -->
+    <text x="78" y="45" text-anchor="middle" class="retro-mono" font-size="11.5" font-weight="700">2020 - 2023</text>
+    <circle cx="78" cy="62" r="5.5" fill="#FFFFFF" stroke="#224E8C" stroke-width="2.5" />
+    <text x="78" y="83" text-anchor="middle" class="retro-mono" font-size="11" font-weight="900">THPT LE HONG PHONG</text>
+    <text x="78" y="98" text-anchor="middle" class="retro-mono" font-size="10.5" font-weight="700" opacity="0.88">THAI NGUYEN</text>
 
-    <!-- Node 2 -->
-    <circle cx="200" cy="62" r="5.5" fill="#FFFFFF" stroke="#224E8C" stroke-width="2.4" />
-    <text x="200" y="84" text-anchor="middle" class="retro-mono" font-size="11.5" font-weight="700">2023</text>
-    <text x="200" y="99" text-anchor="middle" class="retro-mono" font-size="10.5" font-weight="700">UNIVERSITY</text>
-
-    <!-- Node 3 (Current, with live pulse ring) -->
-    <text x="366" y="34" text-anchor="middle" class="retro-mono" font-size="11.5" font-weight="700">NOW</text>
-    <text x="366" y="48" text-anchor="middle" class="retro-mono" font-size="10.5" font-weight="700">SOFTWARE DEV</text>
-    <g transform="translate(366, 62)">
+    <!-- Node 2: HaUI Software Engineering (2023 - 2027, Current) -->
+    <text x="318" y="45" text-anchor="middle" class="retro-mono" font-size="11.5" font-weight="700">2023 - 2027</text>
+    <g transform="translate(318, 62)">
       <circle cx="0" cy="0" r="6" fill="none" stroke="#2B6BC0" stroke-width="1.8" class="node-pulse" />
-      <circle cx="0" cy="0" r="5.5" fill="#FFFFFF" stroke="#224E8C" stroke-width="2.4" />
+      <circle cx="0" cy="0" r="5.5" fill="#FFFFFF" stroke="#224E8C" stroke-width="2.5" />
     </g>
+    <text x="318" y="83" text-anchor="middle" class="retro-mono" font-size="11" font-weight="900">HaUI (HANOI UNIV. OF INDUSTRY)</text>
+    <text x="318" y="98" text-anchor="middle" class="retro-mono" font-size="10.5" font-weight="700" opacity="0.88">SOFTWARE ENGINEERING</text>
   </g>
 
   <!-- EDIT HERE: Connected Focus Pills Flowchart -->
   <g>
-    <!-- Crisp connector lines -->
-    <line x1="704" y1="432" x2="704" y2="446" stroke="#111827" stroke-width="1.8" />
-    <line x1="658" y1="472" x2="658" y2="486" stroke="#111827" stroke-width="1.8" />
-    <line x1="696" y1="512" x2="696" y2="526" stroke="#111827" stroke-width="1.8" />
+    <line x1="704" y1="432" x2="704" y2="448" stroke="#111827" stroke-width="1.8" />
+    <line x1="658" y1="474" x2="658" y2="490" stroke="#111827" stroke-width="1.8" />
+    <line x1="696" y1="516" x2="696" y2="532" stroke="#111827" stroke-width="1.8" />
 
-    <!-- Pill 1 -->
     <rect x="610" y="406" width="154" height="26" rx="13" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
     <text x="687" y="423" text-anchor="middle" class="pill-text">BACKEND DEV</text>
 
-    <!-- Pill 2 -->
-    <rect x="634" y="446" width="128" height="26" rx="13" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
-    <text x="698" y="463" text-anchor="middle" class="pill-text">WEB &amp; UI</text>
+    <rect x="634" y="448" width="128" height="26" rx="13" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
+    <text x="698" y="465" text-anchor="middle" class="pill-text">WEB &amp; UI</text>
 
-    <!-- Pill 3 -->
-    <rect x="576" y="486" width="144" height="26" rx="13" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
-    <text x="648" y="503" text-anchor="middle" class="pill-text">DATABASES</text>
+    <rect x="576" y="490" width="144" height="26" rx="13" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
+    <text x="648" y="507" text-anchor="middle" class="pill-text">DATABASES</text>
 
-    <!-- Pill 4 -->
-    <rect x="618" y="526" width="146" height="26" rx="13" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
-    <text x="691" y="543" text-anchor="middle" class="pill-text">DEVOPS &amp; GIT</text>
+    <rect x="618" y="532" width="146" height="26" rx="13" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
+    <text x="691" y="549" text-anchor="middle" class="pill-text">DEVOPS &amp; GIT</text>
   </g>
 
-  <!-- ==================== 5. BOTTOM SECTION: SKILLS MARQUEE, WORKED AS, QR CODE ==================== -->
-  <!-- SKILLS Section with Smooth Infinite Gliding Marquee -->
-  <g>
-    <text x="72" y="544" class="retro-title" font-size="22" letter-spacing="2">SKILLS</text>
-    <line x1="72" y1="551" x2="188" y2="551" stroke="#224E8C" stroke-width="2.5" />
+  <!-- ==================== 5. BOTTOM SECTION: 4-ROW SKILLS WITH REAL FRAMEWORK LOGOS ==================== -->
+  <!-- EDIT HERE: Skills (4 Separate Rows with Authentic Tech Vector Logos) -->
+  <g transform="translate(72, 538)">
+    <text x="0" y="16" class="retro-title" font-size="22" letter-spacing="2">SKILLS</text>
+    <line x1="0" y1="23" x2="116" y2="23" stroke="#224E8C" stroke-width="2.5" />
 
-    <!-- Clipped Auto-Sliding Skill Belt -->
-    <g clip-path="url(#skillsClip)">
-      <g transform="translate(76, 565)">
-        <g class="skills-marquee">
-          <use href="#skillsTrack" x="0" />
-          <use href="#skillsTrack" x="672" />
+    <!-- ROW 1: BACKEND (Java, Spring Boot, Python, JavaScript) -->
+    <g transform="translate(0, 34)">
+      <rect x="0" y="7" width="88" height="24" rx="5" fill="#EBF4FF" stroke="#224E8C" stroke-width="1.6" />
+      <text x="44" y="23" text-anchor="middle" class="skill-cat">BACKEND</text>
+
+      <g transform="translate(106, 0)">
+        <g class="sk-r1">
+          <!-- Java Logo (Steaming Coffee Cup) -->
+          <g transform="translate(0, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#FFF9F2" />
+            <!-- Orange steam wisps -->
+            <path d="M17.5 16.5 C15 14 20.5 12 18 8.5" fill="none" stroke="#E76F00" stroke-width="1.8" stroke-linecap="round" />
+            <path d="M21.5 16 C19.8 14 23.8 12.2 21.8 9.8" fill="none" stroke="#E76F00" stroke-width="1.6" stroke-linecap="round" />
+            <!-- Blue cup + handle -->
+            <path d="M11 19 H24.5 V24 C24.5 26.8 22 28.5 17.8 28.5 C13.5 28.5 11 26.8 11 24 Z" fill="#5382A1" />
+            <path d="M24.5 20 H27.2 C28.6 20 29.2 21.1 29.2 22.3 C29.2 23.6 28.4 24.7 27 24.7 H24.5" fill="none" stroke="#5382A1" stroke-width="1.9" stroke-linecap="round" />
+            <!-- Saucer wave -->
+            <path d="M9.5 30.8 Q18.5 33.2 27.5 30.5" fill="none" stroke="#E76F00" stroke-width="1.8" stroke-linecap="round" />
+            <text x="19" y="50" text-anchor="middle" class="skill-cap">Java</text>
+          </g>
+
+          <!-- Spring Boot Logo (Green Power/Leaf Emblem) -->
+          <g transform="translate(68, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#F2FBF0" />
+            <!-- Iconic green rounded hexagon/circle -->
+            <path d="M19 6.5 L29.5 12.5 L29.5 25.5 L19 31.5 L8.5 25.5 L8.5 12.5 Z" fill="#6DB33F" />
+            <!-- White Spring leaf inside -->
+            <path d="M13 24.5 C13 17 18.5 13 25 12.5 C24.5 19.5 20.5 24.8 13 24.5 Z" fill="#FFFFFF" />
+            <path d="M12.5 25 C16.5 21.5 20.5 18 24 13.8" fill="none" stroke="#6DB33F" stroke-width="1.7" stroke-linecap="round" />
+            <text x="19" y="50" text-anchor="middle" class="skill-cap">Spring</text>
+          </g>
+
+          <!-- Python Logo (Dual Blue & Yellow Interlocking Snakes) -->
+          <g transform="translate(136, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#1E293B" />
+            <!-- Top-left Blue Snake -->
+            <path d="M18.8 7.5 C13.8 7.5 14 10.5 14 10.5 V13.5 H19.2 V14.8 H11.5 C11.5 14.8 8 14.5 8 19.4 C8 24.3 11 24 11 24 H13.2 V21.2 C13.2 21.2 13 18 16.3 18 H21.6 C21.6 18 24.2 18 24.2 15.2 V10.7 C24.2 10.7 24.6 7.5 18.8 7.5 Z" fill="#3776AB" />
+            <circle cx="16.4" cy="10.4" r="1.2" fill="#FFFFFF" />
+            <!-- Bottom-right Yellow Snake -->
+            <path d="M19.2 30.5 C24.2 30.5 24 27.5 24 27.5 V24.5 H18.8 V23.2 H26.5 C26.5 23.2 30 23.5 30 18.6 C30 13.7 27 14 27 14 H24.8 V16.8 C24.8 16.8 25 20 21.7 20 H16.4 C16.4 20 13.8 20 13.8 22.8 V27.3 C13.8 27.3 13.4 30.5 19.2 30.5 Z" fill="#FFD43B" />
+            <circle cx="21.6" cy="27.6" r="1.2" fill="#1E293B" />
+            <text x="19" y="50" text-anchor="middle" class="skill-cap">Python</text>
+          </g>
+
+          <!-- JavaScript Official Square Logo -->
+          <g transform="translate(204, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#F7DF1E" />
+            <text x="32.5" y="31.5" text-anchor="end" font-family="'Segoe UI','Arial Black',sans-serif" font-size="16" font-weight="900" fill="#111827" letter-spacing="-0.8">JS</text>
+            <text x="19" y="50" text-anchor="middle" class="skill-cap">JS</text>
+          </g>
         </g>
       </g>
-      <!-- Soft edge masks for smooth fade-in / fade-out -->
-      <rect x="72" y="560" width="14" height="58" fill="url(#fadeLeft)" />
-      <rect x="526" y="560" width="16" height="58" fill="url(#fadeRight)" />
+    </g>
+
+    <!-- ROW 2: FRONTEND (HTML5, CSS3, Tailwind CSS, Bootstrap) -->
+    <g transform="translate(0, 90)">
+      <rect x="0" y="7" width="88" height="24" rx="5" fill="#EBF4FF" stroke="#224E8C" stroke-width="1.6" />
+      <text x="44" y="23" text-anchor="middle" class="skill-cat">FRONTEND</text>
+
+      <g transform="translate(106, 0)">
+        <g class="sk-r2">
+          <!-- HTML5 Shield Logo -->
+          <g transform="translate(0, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#FFF5F2" />
+            <path d="M9 7.5 L29 7.5 L27.2 27.2 L19 30.2 L10.8 27.2 Z" fill="#E34F26" />
+            <path d="M19 9.5 H26.9 L25.4 25.8 L19 28.1 Z" fill="#EF652A" />
+            <path d="M13 13 H25 L24.6 16 H16.2 L16.5 19 H24.3 L23.5 25.4 L19 26.8 L14.5 25.4 L14.2 22.2 H17.1 L17.3 23.6 L19 24.1 L20.8 23.6 L21 21.6 H13.8 Z" fill="#FFFFFF" />
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">HTML5</text>
+          </g>
+
+          <!-- CSS3 Shield Logo -->
+          <g transform="translate(68, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#F0F7FF" />
+            <path d="M9 7.5 L29 7.5 L27.2 27.2 L19 30.2 L10.8 27.2 Z" fill="#1572B6" />
+            <path d="M19 9.5 H26.9 L25.4 25.8 L19 28.1 Z" fill="#33A9DC" />
+            <path d="M13 13 H25 L24.2 25.4 L19 26.9 L13.8 25.4 L13.5 22.1 H16.4 L16.6 23.5 L19 24.2 L21.4 23.5 L21.7 20.8 H14.8 L14.5 18.1 H21.9 L22.1 15.8 H13.3 Z" fill="#FFFFFF" />
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">CSS3</text>
+          </g>
+
+          <!-- Tailwind CSS Wave Logo -->
+          <g transform="translate(136, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#0F172A" />
+            <path d="M13 17.5 C13.8 13.6 16.3 12 19.5 12 C23.2 12 24.3 14.7 26 15.2 C27.2 15.5 28.3 15 29.4 13.8 C28.6 17.7 26.1 19.3 22.9 19.3 C19.2 19.3 18.1 16.6 16.4 16.1 C15.2 15.8 14.1 16.3 13 17.5 Z" fill="#38BDF8" />
+            <path d="M8.6 24.5 C9.4 20.6 11.9 19 15.1 19 C18.8 19 19.9 21.7 21.6 22.2 C22.8 22.5 23.9 22 25 20.8 C24.2 24.7 21.7 26.3 18.5 26.3 C14.8 26.3 13.7 23.6 12 23.1 C10.8 22.8 9.7 23.3 8.6 24.5 Z" fill="#38BDF8" />
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">Tailwind</text>
+          </g>
+
+          <!-- Bootstrap Logo (Purple Squircle B) -->
+          <g transform="translate(204, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#7952B3" />
+            <path d="M13 10.5 H20.2 C23.5 10.5 25.4 12.1 25.4 14.7 C25.4 16.5 24.3 17.9 22.4 18.4 C24.8 18.9 26.2 20.5 26.2 22.8 C26.2 25.8 23.9 27.5 20.2 27.5 H13 Z M16.3 17.3 H19.6 C21.3 17.3 22.2 16.5 22.2 15.1 C22.2 13.8 21.3 13.1 19.6 13.1 H16.3 Z M16.3 24.9 H20 C21.9 24.9 22.9 24.1 22.9 22.5 C22.9 20.9 21.8 19.9 19.9 19.9 H16.3 Z" fill="#FFFFFF" />
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">Bootstrap</text>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- ROW 3: DATABASE (MySQL, MongoDB, Redis) -->
+    <g transform="translate(0, 146)">
+      <rect x="0" y="7" width="88" height="24" rx="5" fill="#EBF4FF" stroke="#224E8C" stroke-width="1.6" />
+      <text x="44" y="23" text-anchor="middle" class="skill-cat">DATABASE</text>
+
+      <g transform="translate(106, 0)">
+        <g class="sk-r3">
+          <!-- MySQL Logo (Dolphin Silhouette + Accent) -->
+          <g transform="translate(0, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#F0F8FF" />
+            <!-- Leaping MySQL dolphin silhouette -->
+            <path d="M9.5 24.5 C9.5 16 14 9.5 21 9.5 C24.5 9.5 27.2 11.4 28.4 13.6 C26.8 13.2 25.4 13.5 24.5 14.2 C25.6 15.6 25.8 17.8 24.6 19.8 C22.8 18.6 21 18.5 19.5 19.5 C17.6 20.8 17.4 23.2 18.6 25.2 C16 25.4 13.8 24.4 12.6 22.6 C12 24.2 11 25.2 9.5 24.5 Z" fill="#00758F" />
+            <circle cx="23.2" cy="12.5" r="0.9" fill="#FFFFFF" />
+            <!-- SQL accent bar -->
+            <path d="M10 28.8 H28" stroke="#F29111" stroke-width="2.6" stroke-linecap="round" />
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">MySQL</text>
+          </g>
+
+          <!-- MongoDB Logo (Iconic Bright Green Leaf) -->
+          <g transform="translate(68, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#023430" />
+            <path d="M19 6.5 C19 6.5 26 12.6 26 20.5 C26 25.5 22.5 28.6 19.8 29.8 L19 32 L18.2 29.8 C15.5 28.6 12 25.5 12 20.5 C12 12.6 19 6.5 19 6.5 Z" fill="#00ED64" />
+            <path d="M19 9.5 V29.6" stroke="#023430" stroke-width="1.6" stroke-linecap="round" />
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">MongoDB</text>
+          </g>
+
+          <!-- Redis Logo (Stacked Isometric Crimson Cubes) -->
+          <g transform="translate(136, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#FFF5F5" />
+            <!-- Bottom layer -->
+            <path d="M8.5 24.8 L19 29.5 L29.5 24.8 L29.5 22.2 L19 26.8 L8.5 22.2 Z" fill="#A41E11" />
+            <!-- Mid layer -->
+            <path d="M8.5 20.8 L19 25.4 L29.5 20.8 L29.5 18.2 L19 22.8 L8.5 18.2 Z" fill="#C62828" />
+            <!-- Top diamond -->
+            <path d="M19 10.5 L29.5 15.2 L19 19.8 L8.5 15.2 Z" fill="#DC382D" />
+            <!-- Iconic tiny white Redis emblems on top -->
+            <circle cx="19" cy="13.4" r="1.4" fill="#FFFFFF" />
+            <rect x="22.2" y="14.5" width="2.5" height="2" fill="#FFFFFF" />
+            <polygon points="13.8,15.5 16.5,14.5 16.2,16.8" fill="#FFFFFF" />
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">Redis</text>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- ROW 4: DEVOPS & TOOLS (Docker, Git, VS Code, Postman) -->
+    <g transform="translate(0, 202)">
+      <rect x="0" y="7" width="88" height="24" rx="5" fill="#EBF4FF" stroke="#224E8C" stroke-width="1.6" />
+      <text x="44" y="23" text-anchor="middle" class="skill-cat">DEVOPS</text>
+
+      <g transform="translate(106, 0)">
+        <g class="sk-r4">
+          <!-- Docker Logo (Blue Whale + Containers) -->
+          <g transform="translate(0, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#F0F9FF" />
+            <!-- Stacked containers -->
+            <g fill="#2496ED">
+              <rect x="11.2" y="15.2" width="3.2" height="2.8" rx="0.4" />
+              <rect x="15.1" y="15.2" width="3.2" height="2.8" rx="0.4" />
+              <rect x="19"   y="15.2" width="3.2" height="2.8" rx="0.4" />
+              <rect x="22.9" y="15.2" width="3.2" height="2.8" rx="0.4" />
+              <rect x="15.1" y="11.7" width="3.2" height="2.8" rx="0.4" />
+              <rect x="19"   y="11.7" width="3.2" height="2.8" rx="0.4" />
+              <rect x="19"   y="8.2"  width="3.2" height="2.8" rx="0.4" />
+              <!-- Whale body + tail -->
+              <path d="M7.5 19.2 H27.2 C28.2 17.5 29.7 17.1 30.9 17.7 C31.4 18.8 30.8 20.1 29.7 20.7 C28.2 26 23.6 29 17.6 29 C11.4 29 7.6 25.4 7.5 19.2 Z" />
+            </g>
+            <circle cx="13.5" cy="23.5" r="1.1" fill="#FFFFFF" />
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">Docker</text>
+          </g>
+
+          <!-- Git Logo (Orange Rotated Diamond + Branch Nodes) -->
+          <g transform="translate(68, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#FFF5F3" />
+            <rect x="10.2" y="10.2" width="17.6" height="17.6" rx="3" transform="rotate(45 19 19)" fill="#F05032" />
+            <!-- White git branch + commit nodes -->
+            <line x1="15.5" y1="12.5" x2="22.5" y2="19.5" stroke="#FFFFFF" stroke-width="2" />
+            <line x1="18.2" y1="15.2" x2="18.2" y2="24" stroke="#FFFFFF" stroke-width="2" />
+            <circle cx="18.2" cy="15.2" r="2.2" fill="#FFFFFF" />
+            <circle cx="18.2" cy="24"   r="2.2" fill="#FFFFFF" />
+            <circle cx="22.5" cy="19.5" r="2.2" fill="#FFFFFF" />
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">Git</text>
+          </g>
+
+          <!-- VS Code Logo (Blue Folded Infinity Ribbon) -->
+          <g transform="translate(136, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#EFF6FF" />
+            <path d="M24.8 8 L29.2 10.1 V27.9 L24.8 30 L13.8 19 Z" fill="#0065A9" />
+            <path d="M24.8 8 L9.5 22.3 L11.7 24.4 L24.8 14.5 Z" fill="#007ACC" />
+            <path d="M24.8 30 L9.5 15.7 L11.7 13.6 L24.8 23.5 Z" fill="#1F9CF0" />
+            <path d="M24.8 8 L29.2 10.1 V27.9 L24.8 30 Z" fill="#29A8FF" opacity="0.88" />
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">VSCode</text>
+          </g>
+
+          <!-- Postman Logo (Orange Circle + Space Astronaut Silhouette) -->
+          <g transform="translate(204, 0)">
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#FFF4EF" />
+            <circle cx="19" cy="19" r="12.2" fill="#FF6C37" />
+            <!-- Crisp white Postman stylized rocket/astronaut dial -->
+            <circle cx="21" cy="16.2" r="4.6" fill="#FFFFFF" />
+            <circle cx="22.1" cy="15.3" r="1.9" fill="#FF6C37" />
+            <path d="M11.5 22.8 L17.6 17.8 L20.4 20.6 L14.8 26.2 Z" fill="#FFFFFF" />
+            <path d="M24.5 12.6 L27.8 10.2" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">Postman</text>
+          </g>
+        </g>
+      </g>
     </g>
   </g>
 
-  <!-- EDIT HERE: Worked As / Experience List -->
-  <g transform="translate(72, 628)">
-    <text x="0" y="16" class="retro-title" font-size="22" letter-spacing="2">WORKED AS</text>
-    <line x1="0" y1="23" x2="196" y2="23" stroke="#224E8C" stroke-width="2.5" />
-
-    <text x="0" y="45" class="retro-mono" font-size="13" font-weight="700" letter-spacing="0.4">BACKEND DEVELOPER   - JAVA / SPRING BOOT</text>
-    <text x="0" y="63" class="retro-mono" font-size="13" font-weight="700" letter-spacing="0.4">FULLSTACK BUILDER   - PYTHON / JS / TAILWIND</text>
-    <text x="0" y="81" class="retro-mono" font-size="13" font-weight="700" letter-spacing="0.4">DATABASE &amp; DEVOPS   - MYSQL / REDIS / DOCKER</text>
+  <!-- EDIT HERE: Featured Project Slot -->
+  <g transform="translate(72, 804)">
+    <rect x="0" y="0" width="496" height="28" rx="6" fill="#F4F8FF" stroke="#224E8C" stroke-width="1.8" stroke-dasharray="5 4" />
+    <text x="14" y="18.5" class="retro-title" font-size="11.5" letter-spacing="0.8">PINNED PROJECT:</text>
+    <text x="136" y="18.5" class="retro-mono" font-size="11.5" font-weight="700" opacity="0.85">Coming soon — crafting something cool...</text>
   </g>
 
   <!-- GITHUB QR CODE (Real scannable QR for https://github.com/HuyHoang2277) -->
-  <g transform="translate(10, 0)">
-    <text x="647" y="596" text-anchor="middle" class="retro-title" font-size="15.5" letter-spacing="1.2">GITHUB HERE</text>
+  <g transform="translate(12, 0)">
+    <text x="645" y="660" text-anchor="middle" class="retro-title" font-size="15.5" letter-spacing="1.2">GITHUB HERE</text>
 
     <!-- White Quiet Zone behind QR -->
-    <rect x="595" y="604" width="104" height="104" rx="4" fill="#FFFFFF" stroke="#E5EEF9" stroke-width="1.5" />
+    <rect x="593" y="668" width="104" height="104" rx="4" fill="#FFFFFF" stroke="#E5EEF9" stroke-width="1.5" />
 
     <!-- Authentic 25x25 ISO-18004 QR Code (scaled 3.6x = 90x90) -->
-    <g transform="translate(602, 611) scale(3.6)">
+    <g transform="translate(600, 675) scale(3.6)">
       <path fill="#111827" d="M0 0h7v1h-7zM9 0h5v1h-5zM16 0h1v1h-1zM18 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM14 1h3v1h-3zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h4v1h-4zM14 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h3v1h-3zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM13 3h1v1h-1zM18 3h1v1h-1zM20 3h3v1h-3zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h5v1h-5zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h3v1h-3zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM12 5h5v1h-5zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h7v1h-7zM9 7h4v1h-4zM14 7h1v1h-1zM0 8h5v1h-5zM6 8h4v1h-4zM14 8h2v1h-2zM17 8h1v1h-1zM19 8h1v1h-1zM21 8h1v1h-1zM23 8h1v1h-1zM2 9h2v1h-2zM5 9h1v1h-1zM7 9h1v1h-1zM11 9h3v1h-3zM16 9h1v1h-1zM19 9h1v1h-1zM23 9h1v1h-1zM1 10h2v1h-2zM4 10h3v1h-3zM8 10h1v1h-1zM10 10h1v1h-1zM15 10h1v1h-1zM19 10h3v1h-3zM23 10h2v1h-2zM0 11h5v1h-5zM7 11h2v1h-2zM11 11h1v1h-1zM16 11h4v1h-4zM24 11h1v1h-1zM1 12h1v1h-1zM3 12h1v1h-1zM6 12h1v1h-1zM8 12h3v1h-3zM12 12h3v1h-3zM17 12h2v1h-2zM20 12h1v1h-1zM22 12h3v1h-3zM0 13h2v1h-2zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM14 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM0 14h1v1h-1zM5 14h2v1h-2zM9 14h1v1h-1zM12 14h1v1h-1zM14 14h2v1h-2zM17 14h5v1h-5zM23 14h2v1h-2zM0 15h1v1h-1zM2 15h1v1h-1zM7 15h5v1h-5zM14 15h1v1h-1zM18 15h3v1h-3zM24 15h1v1h-1zM0 16h1v1h-1zM2 16h2v1h-2zM6 16h2v1h-2zM9 16h12v1h-12zM22 16h1v1h-1zM8 17h1v1h-1zM11 17h1v1h-1zM13 17h4v1h-4zM20 17h2v1h-2zM0 18h7v1h-7zM8 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h3v1h-3zM0 19h1v1h-1zM6 19h1v1h-1zM9 19h2v1h-2zM12 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM20 19h2v1h-2zM23 19h1v1h-1zM0 20h1v1h-1zM2 20h3v1h-3zM6 20h1v1h-1zM8 20h1v1h-1zM12 20h1v1h-1zM14 20h7v1h-7zM22 20h2v1h-2zM0 21h1v1h-1zM2 21h3v1h-3zM6 21h1v1h-1zM8 21h1v1h-1zM11 21h1v1h-1zM13 21h1v1h-1zM17 21h2v1h-2zM20 21h5v1h-5zM0 22h1v1h-1zM2 22h3v1h-3zM6 22h1v1h-1zM8 22h2v1h-2zM21 22h2v1h-2zM24 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM11 23h1v1h-1zM16 23h1v1h-1zM19 23h3v1h-3zM24 23h1v1h-1zM0 24h7v1h-7zM8 24h2v1h-2zM11 24h4v1h-4zM18 24h7v1h-7z" />
     </g>
 
     <!-- Subtle animated blue laser scan across QR -->
     <g clip-path="url(#qrClip)">
-      <rect x="602" y="611" width="90" height="4" fill="#2B6BC0" opacity="0.55" class="qr-scan" />
+      <rect x="600" y="675" width="90" height="4" fill="#2B6BC0" opacity="0.55" class="qr-scan" />
     </g>
 
     <!-- Cute animated lime-yellow hand-drawn curved arrow -->
-    <g transform="translate(706, 616)">
+    <g transform="translate(704, 680)">
       <g class="arrow-bob" fill="none" stroke="#C5DF2B" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
         <path d="M40 4 C40 24, 24 38, 6 40" />
         <path d="M16 30 L4 40 L18 48" />
       </g>
     </g>
+
+    <text x="645" y="790" text-anchor="middle" class="retro-mono" font-size="10" font-weight="700" opacity="0.72">SCAN FOR REPOS</text>
   </g>
 
   <!-- ==================== 6. OVERLAPPING FLOATING WINDOW ("WWW.ABOUT.ME") ==================== -->
@@ -612,13 +695,10 @@
     <!-- Floating Window Shell with Elevated Shadow -->
     <g filter="url(#cardShadow)">
       <g clip-path="url(#aboutWindowClip)">
-        <!-- Blue Card Body -->
         <rect x="326" y="104" width="512" height="282" fill="url(#aboutBlueGrad)" />
-        <!-- White Title Bar -->
         <rect x="326" y="104" width="512" height="44" fill="#FFFFFF" />
         <line x1="326" y1="148" x2="838" y2="148" stroke="#1E4984" stroke-width="3" />
       </g>
-      <!-- Outer Border Stroke -->
       <rect x="326" y="104" width="512" height="282" rx="16" ry="16" fill="none" stroke="#1E4984" stroke-width="3" />
     </g>
 
@@ -630,43 +710,45 @@
     <!-- WWW.ABOUT.ME Header Text -->
     <text x="558" y="133" text-anchor="middle" class="retro-title" font-size="21" letter-spacing="2.5">WWW.ABOUT.ME</text>
 
-    <!-- EDIT HERE: Name, Contact & Bio inside Blue Card -->
+    <!-- EDIT HERE: Name (1 Line), Contact & Tidy Justified Bio inside Blue Card -->
     <g transform="translate(348, 178)">
-      <text x="0" y="6"  class="retro-white" font-size="25" font-weight="900" letter-spacing="1.8">NGUYEN HUY</text>
-      <text x="0" y="34" class="retro-white" font-size="25" font-weight="900" letter-spacing="1.8">HOANG</text>
-      <rect x="92" y="14" width="12" height="22" fill="#9BD0FF" class="caret-blink" />
+      <!-- 1-Line Name + Blinking Cursor -->
+      <text x="0" y="6" class="retro-white" font-size="24" font-weight="900" letter-spacing="1.4">NGUYEN HUY HOANG</text>
+      <rect x="242" y="-12" width="11" height="21" fill="#9BD0FF" class="caret-blink" />
 
-      <!-- Contact Row 1: GitHub / Phone -->
-      <g transform="translate(0, 48)">
+      <!-- Role Subtitle -->
+      <text x="0" y="27" class="retro-white" font-size="12" font-weight="700" fill="#A9D6FF">// Software Engineering Student @ HaUI</text>
+
+      <!-- Contact Row 1: GitHub -->
+      <g transform="translate(0, 44)">
         <circle cx="7" cy="7" r="6.5" fill="none" stroke="#CFE6FF" stroke-width="1.6" />
         <path d="M4.2 7l2 2 3.8-4" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
         <text x="22" y="11" class="retro-white" font-size="12.5" opacity="0.96">github.com/HuyHoang2277</text>
       </g>
 
       <!-- Contact Row 2: Email -->
-      <g transform="translate(0, 68)">
+      <g transform="translate(0, 65)">
         <rect x="0.5" y="2" width="13" height="10" rx="1.8" fill="none" stroke="#CFE6FF" stroke-width="1.6" />
         <path d="M1.2 3l5.8 4.4L12.8 3" fill="none" stroke="#CFE6FF" stroke-width="1.5" stroke-linejoin="round" />
-        <text x="22" y="11" class="retro-white" font-size="12.5" opacity="0.96">your.email@gmail.com</text>
+        <text x="22" y="11" class="retro-white" font-size="12.5" opacity="0.96">huyhoangtkcn2277@gmail.com</text>
       </g>
 
       <!-- Contact Row 3: Location -->
-      <g transform="translate(0, 88)">
+      <g transform="translate(0, 86)">
         <path d="M7 1C4.2 1 2 3.1 2 5.8c0 3.6 5 7.7 5 7.7s5-4.1 5-7.7C12 3.1 9.8 1 7 1z" fill="none" stroke="#CFE6FF" stroke-width="1.6" />
         <circle cx="7" cy="5.8" r="1.7" fill="#FFFFFF" />
-        <text x="22" y="11" class="retro-white" font-size="12.5" opacity="0.96">Vietnam</text>
+        <text x="22" y="11" class="retro-white" font-size="12.5" opacity="0.96">Hanoi / Thai Nguyen, Vietnam</text>
       </g>
 
-      <!-- Bio Paragraph -->
-      <text x="0" y="124" class="retro-white" font-size="11.5" font-style="italic" fill="#BFE0FF">"I don't know where I'm going, but I'll keep walking."</text>
-      <text x="0" y="143" class="retro-white" font-size="11.5" opacity="0.94">Software developer passionate about Java Spring Boot,</text>
-      <text x="0" y="159" class="retro-white" font-size="11.5" opacity="0.94">Python, JavaScript, databases &amp; backend architecture.</text>
-      <text x="0" y="175" class="retro-white" font-size="11.5" opacity="0.94">Always exploring clean engineering &amp; shipping ideas.</text>
-      <text x="0" y="191" class="retro-white" font-size="11.5" opacity="0.94">Feel free to explore my repos or reach out anytime!</text>
+      <!-- Quote + Evenly Balanced Justified Bio (exact 53-char lines for crisp right edge!) -->
+      <text x="0" y="121" class="retro-white" font-size="11.5" font-style="italic" fill="#C7E5FF">"I don't know where I'm going, but I'll keep walking."</text>
+      <text x="0" y="141" class="retro-white" font-size="11.5" opacity="0.95" textLength="364" lengthAdjust="spacing">Software Engineering student at HaUI focusing on Java</text>
+      <text x="0" y="157" class="retro-white" font-size="11.5" opacity="0.95" textLength="364" lengthAdjust="spacing">Spring Boot, Python, JS, Docker and modern databases.</text>
+      <text x="0" y="173" class="retro-white" font-size="11.5" opacity="0.95" textLength="364" lengthAdjust="spacing">Growing step by step through real-world projects, and</text>
+      <text x="0" y="189" class="retro-white" font-size="11.5" opacity="0.95">always excited to learn, build &amp; collaborate!</text>
     </g>
 
     <!-- ==================== 7. HAND-DRAWN CHIBI AVATAR + FLOATING CROWN ==================== -->
-    <!-- Positioned to pop gently across the titlebar border just like the reference -->
     <g transform="translate(684, 124)">
       <!-- Floating Hand-drawn Yellow Crown -->
       <g transform="translate(96, -34)">
@@ -678,15 +760,12 @@
 
       <!-- White Die-Cut Sticker Halo behind Chibi -->
       <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
-        <!-- Hair silhouette -->
         <path d="M22 60 C12 42, 20 14, 48 10 C60 6, 78 6, 94 14 C116 20, 124 44, 114 64 C119 72, 116 84, 107 86 C100 100, 86 108, 69 108 C52 108, 37 100, 30 86 C21 84, 18 72, 22 60 Z" />
-        <!-- Shoulders silhouette -->
         <path d="M4 144 C12 118, 34 106, 69 106 C104 106, 126 118, 134 144 C124 148, 108 150, 96 147 C82 144, 56 144, 42 147 C30 150, 14 148, 4 144 Z" />
       </g>
 
-      <!-- Chibi Shoulders / Hoodie / Crewneck -->
+      <!-- Chibi Shoulders -->
       <path d="M6 143 C14 118, 35 107, 69 107 C103 107, 124 118, 132 143 C122 146, 108 148, 96 145 C82 142, 56 142, 42 145 C30 148, 16 146, 6 143 Z" fill="#FFFFFF" stroke="#111418" stroke-width="3.2" stroke-linejoin="round" />
-      <!-- Collar + hand-drawn sleeve crease lines -->
       <path d="M47 108 C53 122, 85 122, 91 108" fill="none" stroke="#111418" stroke-width="3" stroke-linecap="round" />
       <path d="M41 112 C51 130, 87 130, 97 112" fill="none" stroke="#111418" stroke-width="2.2" stroke-linecap="round" />
       <path d="M27 129 C24 134, 23 139, 24 144" fill="none" stroke="#111418" stroke-width="2.4" stroke-linecap="round" />
@@ -702,42 +781,33 @@
       <!-- Face Contour -->
       <path d="M30 56 C28 84, 42 106, 69 106 C96 106, 110 84, 108 56 C106 34, 92 26, 69 26 C46 26, 32 34, 30 56 Z" fill="#FFFFFF" stroke="#111418" stroke-width="3.2" />
 
-      <!-- Fluffy Black Chibi Hair with cute fringe bangs -->
+      <!-- Fluffy Black Chibi Hair -->
       <path d="M25 66 C16 54, 18 33, 30 22 C36 14, 48 11, 56 12 C64 7, 81 8, 88 14 C102 15, 115 24, 118 39 C121 51, 117 61, 111 67 C110 56, 106 47, 102 45 L97 53 C94 46, 89 41, 84 40 L80 51 C75 43, 68 40, 62 41 L57 52 C53 45, 48 42, 43 43 L39 54 C35 48, 32 49, 29 58 Z" fill="#111418" stroke="#111418" stroke-width="2" stroke-linejoin="round" />
 
-      <!-- Eyebrows -->
+      <!-- Eyebrows, Eyes, Blush, Smile -->
       <path d="M46 61 Q52 57 58 60" fill="none" stroke="#111418" stroke-width="2.3" stroke-linecap="round" />
       <path d="M80 60 Q86 57 92 61" fill="none" stroke="#111418" stroke-width="2.3" stroke-linecap="round" />
-
-      <!-- Eyes (cute retro ink dots) -->
       <circle cx="52" cy="71" r="3.1" fill="#111418" />
       <circle cx="86" cy="71" r="3.1" fill="#111418" />
-
-      <!-- Subtle Blush Dashes -->
       <line x1="40" y1="79" x2="46" y2="79" stroke="#CBD5E1" stroke-width="2.2" stroke-linecap="round" />
       <line x1="92" y1="79" x2="98" y2="79" stroke="#CBD5E1" stroke-width="2.2" stroke-linecap="round" />
-
-      <!-- Tiny Nose & Friendly Smile -->
       <path d="M68 74 Q66 78 69 79" fill="none" stroke="#111418" stroke-width="2" stroke-linecap="round" />
       <path d="M60 88 Q69 94 78 88" fill="none" stroke="#111418" stroke-width="2.6" stroke-linecap="round" />
     </g>
 
     <!-- ==================== 8. PIXEL CURSOR + CLICK BURST ==================== -->
     <g transform="translate(744, 356)">
-      <!-- Click burst rays -->
       <g class="click-burst" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round">
         <line x1="-10" y1="-2" x2="-19" y2="-4" />
         <line x1="-4"  y1="-11" x2="-9" y2="-20" />
         <line x1="8"   y1="-12" x2="11" y2="-21" />
       </g>
-
-      <!-- Chunky Retro Pixel Arrow Pointer -->
       <g class="cursor-move" filter="url(#cursorShadow)">
         <path d="M0 0 L0 36 L9 27 L16 40 L23 36 L16 23 L29 23 Z" fill="#FFFFFF" stroke="#111827" stroke-width="3.5" stroke-linejoin="miter" />
       </g>
     </g>
   </g>
 
-  <!-- Subtle outer rounded frame stroke to look clean in both Light and Dark GitHub modes -->
-  <rect x="1" y="1" width="878" height="758" rx="17" ry="17" fill="none" stroke="#224E8C" stroke-opacity="0.35" stroke-width="2" />
+  <!-- Subtle outer rounded frame stroke -->
+  <rect x="1" y="1" width="878" height="886" rx="17" ry="17" fill="none" stroke="#224E8C" stroke-opacity="0.35" stroke-width="2" />
 </svg>
