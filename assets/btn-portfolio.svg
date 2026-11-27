@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 54" width="184" height="54" role="img" aria-label="HD-2D Portfolio">
+  <title>Nguyễn Huy Hoàng — HD-2D Portfolio</title>
+  <defs>
+    <linearGradient id="portGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="55%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#271D3D" />
+    </linearGradient>
+  </defs>
+  <style>
+    .btn-txt {
+      font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 0.9px;
+      fill: #FDE68A;
+    }
+    .arrow-glide {
+      animation: nudge 1.8s ease-in-out infinite;
+    }
+    @keyframes nudge {
+      0%, 100% { transform: translateX(0px); }
+      50%      { transform: translateX(3.5px); }
+    }
+  </style>
+  <rect x="2" y="7" width="174" height="43" rx="10" fill="#040814" opacity="0.9" />
+  <rect x="6" y="3" width="174" height="43" rx="10" fill="url(#portGrad)" stroke="#FBBF24" stroke-width="2.6" />
+  <!-- Glowing Sparkle / HD-2D Star Icon -->
+  <g transform="translate(18, 13)">
+    <path d="M11 0 L13.8 7.6 L21.5 10.5 L13.8 13.4 L11 21 L8.2 13.4 L0.5 10.5 L8.2 7.6 Z" fill="#FBBF24" />
+  </g>
+  <text x="46" y="29" class="btn-txt">HD-2D SITE</text>
+  <g transform="translate(154, 19)">
+    <path class="arrow-glide" d="M0 0 L6 5.5 L0 11" fill="none" stroke="#FDE68A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

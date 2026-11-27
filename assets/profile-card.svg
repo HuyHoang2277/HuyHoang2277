@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 888" width="880" height="888" role="img" aria-label="Nguyen Huy Hoang - Retro OS GitHub Profile">
-  <title>Nguyễn Huy Hoàng — Retro OS Profile</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 888" width="880" height="888" role="img" aria-label="Nguyen Huy Hoang - Midnight Retro OS GitHub Profile">
+  <title>Nguyễn Huy Hoàng — Midnight Retro OS Profile</title>
 
   <defs>
     <!-- Rounded outer canvas clip -->
@@ -12,43 +12,79 @@
       <rect x="326" y="104" width="512" height="282" rx="16" ry="16" />
     </clipPath>
 
-    <!-- QR scanner clip -->
-    <clipPath id="qrClip">
-      <rect x="600" y="675" width="90" height="90" rx="2" />
+    <!-- Rounded clip for Lanterns Photo Card -->
+    <clipPath id="photoClip">
+      <rect x="5" y="5" width="120" height="160" rx="6" ry="6" />
     </clipPath>
 
-    <!-- Windows XP Bliss Sky Gradient -->
-    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#3E7CE0" />
-      <stop offset="48%" stop-color="#69A7F4" />
-      <stop offset="85%" stop-color="#AED5FC" />
-      <stop offset="100%" stop-color="#DDF0FF" />
+    <!-- Clips for Right-Side Dev Widgets -->
+    <clipPath id="termClip">
+      <rect x="526" y="406" width="248" height="224" rx="10" ry="10" />
+    </clipPath>
+    <clipPath id="musicClip">
+      <rect x="526" y="646" width="248" height="184" rx="10" ry="10" />
+    </clipPath>
+
+    <!-- Subtle Retro Blueprint Grid Pattern -->
+    <pattern id="nightGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#93C5FD" stroke-width="0.6" stroke-opacity="0.1" />
+    </pattern>
+
+    <!-- Outer Midnight Twilight Sky Gradient -->
+    <linearGradient id="nightSkyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B1E" />
+      <stop offset="38%" stop-color="#131B3A" />
+      <stop offset="72%" stop-color="#271D3D" />
+      <stop offset="100%" stop-color="#143366" />
     </linearGradient>
 
-    <!-- Meadow Far Hill Gradient -->
-    <linearGradient id="hillFarGrad" x1="0%" y1="0%" x2="10%" y2="100%">
-      <stop offset="0%" stop-color="#8BD34A" />
-      <stop offset="55%" stop-color="#63B234" />
-      <stop offset="100%" stop-color="#4A8E24" />
+    <!-- Outer Distant Mountain Gradients -->
+    <linearGradient id="horizonFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1B2A52" />
+      <stop offset="100%" stop-color="#0D1630" />
+    </linearGradient>
+    <linearGradient id="horizonNear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121F42" />
+      <stop offset="100%" stop-color="#070C1D" />
     </linearGradient>
 
-    <!-- Meadow Near Hill Gradient -->
-    <linearGradient id="hillNearGrad" x1="20%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#76C43D" />
-      <stop offset="45%" stop-color="#58A42C" />
-      <stop offset="100%" stop-color="#3B791B" />
-    </linearGradient>
-
-    <!-- Sunlit Meadow Sheen -->
-    <radialGradient id="sunGlow" cx="28%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#C8F269" stop-opacity="0.5" />
-      <stop offset="100%" stop-color="#76C43D" stop-opacity="0" />
+    <!-- Soft Twilight Horizon Glow -->
+    <radialGradient id="twilightGlow" cx="76%" cy="56%" r="52%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#070B1E" stop-opacity="0" />
     </radialGradient>
 
-    <!-- About.Me Card Blue Gradient -->
-    <linearGradient id="aboutBlueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#2B6BC0" />
-      <stop offset="100%" stop-color="#1E529B" />
+    <!-- Warm Moon Aura Glow -->
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Window Titlebar Cool Slate Gradient -->
+    <linearGradient id="titleBarGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#EBF1F8" />
+    </linearGradient>
+
+    <!-- About.Me Card Midnight Racing Blue Gradient -->
+    <linearGradient id="aboutNightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E172E" />
+      <stop offset="52%" stop-color="#162B5A" />
+      <stop offset="100%" stop-color="#1C478F" />
+    </linearGradient>
+
+    <!-- Music Player Body Gradient -->
+    <linearGradient id="musicBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#16254A" />
+    </linearGradient>
+
+    <!-- Music Progress Bar Gradient -->
+    <linearGradient id="progGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#FBBF24" />
     </linearGradient>
 
     <!-- Instagram vibrant badge gradient -->
@@ -60,19 +96,29 @@
       <stop offset="100%" stop-color="#4F5BD5" />
     </linearGradient>
 
-    <!-- Soft blur for fluffy XP clouds -->
-    <filter id="cloudBlur" x="-15%" y="-15%" width="130%" height="130%">
-      <feGaussianBlur stdDeviation="4.5" />
+    <!-- Soft blur for twilight mist clouds -->
+    <filter id="mistBlur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="5" />
     </filter>
 
     <!-- Elevated shadow for floating WWW.ABOUT.ME window -->
     <filter id="cardShadow" x="-10%" y="-10%" width="125%" height="130%">
-      <feDropShadow dx="4" dy="8" stdDeviation="6" flood-color="#0E2342" flood-opacity="0.32" />
+      <feDropShadow dx="4" dy="8" stdDeviation="6.5" flood-color="#050B1C" flood-opacity="0.42" />
+    </filter>
+
+    <!-- Photo sticker soft shadow -->
+    <filter id="photoShadow" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="2" dy="5" stdDeviation="4" flood-color="#040814" flood-opacity="0.45" />
+    </filter>
+
+    <!-- Subtle drop shadow for right-column mini windows -->
+    <filter id="widgetShadow" x="-8%" y="-8%" width="118%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#0F2042" flood-opacity="0.16" />
     </filter>
 
     <!-- Subtle drop shadow for pixel cursor -->
     <filter id="cursorShadow" x="-25%" y="-25%" width="160%" height="160%">
-      <feDropShadow dx="2" dy="3" stdDeviation="2" flood-color="#0C1B33" flood-opacity="0.35" />
+      <feDropShadow dx="2" dy="3" stdDeviation="2" flood-color="#040814" flood-opacity="0.45" />
     </filter>
   </defs>
 
@@ -80,119 +126,167 @@
     .retro-title {
       font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
       font-weight: 900;
-      fill: #224E8C;
+      fill: #0F2042;
     }
     .retro-mono {
       font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
-      fill: #224E8C;
+      fill: #1A335C;
     }
     .retro-white {
       font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
-      fill: #FFFFFF;
+      fill: #F8FAFC;
     }
-    .pill-text {
+    .term-txt {
       font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
-      font-size: 12px;
+      font-size: 10.6px;
       font-weight: 700;
-      fill: #111827;
-      letter-spacing: 0.6px;
     }
     .skill-cat {
       font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
       font-size: 11px;
       font-weight: 900;
-      fill: #224E8C;
+      fill: #0F2042;
       letter-spacing: 0.6px;
     }
     .skill-cap {
       font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
       font-size: 9.5px;
       font-weight: 700;
-      fill: #335584;
+      fill: #2B4570;
     }
 
-    /* Smooth drifting Bliss clouds */
-    .cloud-layer-a {
-      animation: cloudDriftA 46s linear infinite;
-    }
-    .cloud-layer-b {
-      animation: cloudDriftB 64s linear infinite;
-    }
-    @keyframes cloudDriftA {
+    /* Drifting twilight mist clouds */
+    .mist-a { animation: mistDriftA 52s linear infinite; }
+    .mist-b { animation: mistDriftB 68s linear infinite; }
+    @keyframes mistDriftA {
       0%   { transform: translateX(0px); }
       100% { transform: translateX(880px); }
     }
-    @keyframes cloudDriftB {
+    @keyframes mistDriftB {
       0%   { transform: translateX(0px); }
       100% { transform: translateX(-880px); }
     }
 
-    /* Floating WWW.ABOUT.ME window gentle levitation */
-    .about-float {
-      animation: windowLevitate 5.4s ease-in-out infinite;
+    /* Twinkling stars */
+    .star-1 { animation: twinkle 2.8s ease-in-out 0.0s infinite; }
+    .star-2 { animation: twinkle 3.4s ease-in-out 0.9s infinite; }
+    .star-3 { animation: twinkle 2.5s ease-in-out 1.6s infinite; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.95; }
+      50%      { opacity: 0.25; }
     }
+
+    /* Shooting star */
+    .shooting-star { animation: shoot 7.5s ease-in-out infinite; }
+    @keyframes shoot {
+      0%, 72%, 100% { transform: translate(0px, 0px); opacity: 0; }
+      76%           { opacity: 0.95; }
+      88%           { transform: translate(-180px, 95px); opacity: 0; }
+    }
+
+    /* Floating WWW.ABOUT.ME window gentle levitation */
+    .about-float { animation: windowLevitate 5.4s ease-in-out infinite; }
     @keyframes windowLevitate {
       0%, 100% { transform: translateY(0px); }
       50%      { transform: translateY(-4px); }
     }
 
-    /* Hand-drawn yellow crown float and tilt */
-    .crown-float {
-      animation: crownBob 3.2s ease-in-out infinite;
-    }
-    @keyframes crownBob {
-      0%, 100% { transform: translateY(0px) rotate(0deg); }
-      50%      { transform: translateY(-5px) rotate(5deg); }
+    /* Subtle sparkle float near lantern photo */
+    .sparkle-float { animation: sparkBob 3.1s ease-in-out infinite; }
+    @keyframes sparkBob {
+      0%, 100% { transform: translateY(0px) scale(1); opacity: 0.95; }
+      50%      { transform: translateY(-4px) scale(1.12); opacity: 0.65; }
     }
 
-    /* Blinking terminal cursor after name */
-    .caret-blink {
-      animation: blink 1.05s steps(2, start) infinite;
-    }
+    /* Blinking terminal cursor */
+    .caret-blink { animation: blink 1.05s steps(2, start) infinite; }
     @keyframes blink {
       0%, 49%  { opacity: 1; }
       50%, 100% { opacity: 0; }
     }
 
-    /* Online status green dot pulse */
-    .status-pulse {
-      animation: statusGlow 2.2s ease-in-out infinite;
+    /* Looping Dev Build Cycle inside TERMINAL.SH (11s loop, starts full at -8.8s then replays live!) */
+    .tl-1  { animation: tStep1  11s linear -8.8s infinite; }
+    .tl-2  { animation: tStep2  11s linear -8.8s infinite; }
+    .tl-3  { animation: tStep3  11s linear -8.8s infinite; }
+    .tl-4  { animation: tStep4  11s linear -8.8s infinite; }
+    .tl-5  { animation: tStep5  11s linear -8.8s infinite; }
+    .tl-6  { animation: tStep6  11s linear -8.8s infinite; }
+    .tl-7  { animation: tStep7  11s linear -8.8s infinite; }
+    .tl-8  { animation: tStep8  11s linear -8.8s infinite; }
+    .tl-9  { animation: tStep9  11s linear -8.8s infinite; }
+    .tl-10 { animation: tStep10 11s linear -8.8s infinite; }
+    .tl-11 { animation: tStep11 11s linear -8.8s infinite; }
+
+    .st-run { animation: badgeRun 11s linear -8.8s infinite; }
+    .st-err { animation: badgeErr 11s linear -8.8s infinite; }
+    .st-ok  { animation: badgeOk  11s linear -8.8s infinite; }
+
+    @keyframes tStep1  { 0%,1%{opacity:0} 2%,94%{opacity:1} 96%,100%{opacity:0} }
+    @keyframes tStep2  { 0%,7%{opacity:0} 9%,94%{opacity:1} 96%,100%{opacity:0} }
+    @keyframes tStep3  { 0%,16%{opacity:0} 18%,94%{opacity:1} 96%,100%{opacity:0} }
+    @keyframes tStep4  { 0%,22%{opacity:0} 24%,94%{opacity:1} 96%,100%{opacity:0} }
+    @keyframes tStep5  { 0%,28%{opacity:0} 30%,94%{opacity:1} 96%,100%{opacity:0} }
+    @keyframes tStep6  { 0%,40%{opacity:0} 42%,94%{opacity:1} 96%,100%{opacity:0} }
+    @keyframes tStep7  { 0%,48%{opacity:0} 50%,94%{opacity:1} 96%,100%{opacity:0} }
+    @keyframes tStep8  { 0%,56%{opacity:0} 58%,94%{opacity:1} 96%,100%{opacity:0} }
+    @keyframes tStep9  { 0%,66%{opacity:0} 68%,94%{opacity:1} 96%,100%{opacity:0} }
+    @keyframes tStep10 { 0%,73%{opacity:0} 75%,94%{opacity:1} 96%,100%{opacity:0} }
+    @keyframes tStep11 { 0%,80%{opacity:0} 82%,94%{opacity:1} 96%,100%{opacity:0} }
+
+    @keyframes badgeRun { 0%,16%{opacity:1} 17%,55%{opacity:0} 56%,65%{opacity:1} 66%,100%{opacity:0} }
+    @keyframes badgeErr { 0%,16%{opacity:0} 17%,55%{opacity:1} 56%,100%{opacity:0} }
+    @keyframes badgeOk  { 0%,65%{opacity:0} 66%,95%{opacity:1} 96%,100%{opacity:0} }
+
+    /* Spinning vinyl disc inside MUSIC.EXE */
+    .vinyl-spin { animation: spinDisc 6.5s linear infinite; }
+    @keyframes spinDisc {
+      0%   { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
     }
+
+    /* Equalizer bouncing bars inside MUSIC.EXE */
+    .eq-1 { animation: eqJump 0.95s ease-in-out 0.00s infinite; }
+    .eq-2 { animation: eqJump 0.80s ease-in-out 0.15s infinite; }
+    .eq-3 { animation: eqJump 1.05s ease-in-out 0.30s infinite; }
+    .eq-4 { animation: eqJump 0.75s ease-in-out 0.10s infinite; }
+    .eq-5 { animation: eqJump 0.90s ease-in-out 0.45s infinite; }
+    .eq-6 { animation: eqJump 0.85s ease-in-out 0.25s infinite; }
+    .eq-7 { animation: eqJump 1.00s ease-in-out 0.35s infinite; }
+    @keyframes eqJump {
+      0%, 100% { transform: scaleY(0.32); }
+      50%      { transform: scaleY(1.0); }
+    }
+
+    /* Online status green dot pulse */
+    .status-pulse { animation: statusGlow 2.2s ease-in-out infinite; }
     @keyframes statusGlow {
       0%, 100% { transform: scale(1); opacity: 0.7; }
       50%      { transform: scale(2.1); opacity: 0; }
     }
 
     /* Pixel cursor nudge + click burst */
-    .cursor-move {
-      animation: cursorTap 3.6s ease-in-out infinite;
-    }
+    .cursor-move { animation: cursorTap 3.6s ease-in-out infinite; }
     @keyframes cursorTap {
       0%, 60%, 100% { transform: translate(0px, 0px) scale(1); }
       72%           { transform: translate(-3px, -3px) scale(0.93); }
       82%           { transform: translate(0px, 0px) scale(1); }
     }
-    .click-burst {
-      animation: burstPop 3.6s ease-in-out infinite;
-    }
+    .click-burst { animation: burstPop 3.6s ease-in-out infinite; }
     @keyframes burstPop {
       0%, 66%, 92%, 100% { opacity: 0.2; transform: scale(0.85); }
       74%, 84%           { opacity: 1; transform: scale(1.12); }
     }
 
     /* Marching dashed timeline extension */
-    .dash-march {
-      animation: dashFlow 1.6s linear infinite;
-    }
+    .dash-march { animation: dashFlow 1.6s linear infinite; }
     @keyframes dashFlow {
       0%   { stroke-dashoffset: 0; }
       100% { stroke-dashoffset: -26; }
     }
 
     /* Current timeline node pulse */
-    .node-pulse {
-      animation: pulseRing 2.4s ease-out infinite;
-    }
+    .node-pulse { animation: pulseRing 2.4s ease-out infinite; }
     @keyframes pulseRing {
       0%   { transform: scale(1); opacity: 0.78; }
       100% { transform: scale(2.6); opacity: 0; }
@@ -209,12 +303,8 @@
     }
 
     /* Cute doodle micro-animations */
-    .music-bob {
-      animation: tinyBob 2.2s ease-in-out infinite;
-    }
-    .invader-hop {
-      animation: alienHop 1.8s steps(2, end) infinite;
-    }
+    .music-bob { animation: tinyBob 2.2s ease-in-out infinite; }
+    .invader-hop { animation: alienHop 1.8s steps(2, end) infinite; }
     @keyframes tinyBob {
       0%, 100% { transform: translateY(0px); }
       50%      { transform: translateY(-3px); }
@@ -224,95 +314,104 @@
       50%  { transform: translateY(-3px); }
       100% { transform: translateY(0px); }
     }
-
-    /* Arrow bounce pointing to QR */
-    .arrow-bob {
-      animation: arrowNudge 2s ease-in-out infinite;
-    }
-    @keyframes arrowNudge {
-      0%, 100% { transform: translate(0px, 0px); }
-      50%      { transform: translate(-4px, 3px); }
-    }
-
-    /* Subtle QR scanner line */
-    .qr-scan {
-      animation: scanSweep 3.8s ease-in-out infinite;
-    }
-    @keyframes scanSweep {
-      0%, 100% { transform: translateY(0px); opacity: 0; }
-      10%      { opacity: 0.75; }
-      50%      { transform: translateY(84px); opacity: 0.75; }
-      60%      { opacity: 0; }
-    }
   </style>
 
-  <!-- ==================== 1. WINDOWS XP BLISS BACKGROUND ==================== -->
+  <!-- ==================== 1. MIDNIGHT TWILIGHT SKYLINE BACKGROUND ==================== -->
   <g clip-path="url(#canvasClip)">
-    <!-- Sky -->
-    <rect x="0" y="0" width="880" height="560" fill="url(#skyGrad)" />
+    <rect x="0" y="0" width="880" height="888" fill="url(#nightSkyGrad)" />
+    <rect x="0" y="0" width="880" height="888" fill="url(#nightGrid)" />
+    <rect x="0" y="0" width="880" height="888" fill="url(#twilightGlow)" />
 
-    <!-- Animated Cloud Layer A (drifting right) -->
-    <g class="cloud-layer-a" filter="url(#cloudBlur)" opacity="0.88">
-      <g id="cloudSetA">
-        <ellipse cx="115" cy="64" rx="108" ry="30" fill="#FFFFFF" />
-        <ellipse cx="170" cy="48" rx="74" ry="28" fill="#FFFFFF" />
-        <ellipse cx="55" cy="74" rx="68" ry="20" fill="#EEF6FF" />
-        <ellipse cx="560" cy="86" rx="115" ry="26" fill="#FFFFFF" opacity="0.82" />
-        <ellipse cx="628" cy="70" rx="66" ry="24" fill="#FFFFFF" opacity="0.9" />
-        <ellipse cx="790" cy="195" rx="125" ry="28" fill="#FFFFFF" opacity="0.65" />
-      </g>
-      <use href="#cloudSetA" x="-880" />
+    <!-- Glowing Crescent Moon -->
+    <g transform="translate(830, 46)">
+      <circle cx="0" cy="0" r="36" fill="url(#moonGlow)" />
+      <path d="M 6 -13 A 14 14 0 1 0 14 8 A 11 11 0 1 1 6 -13 Z" fill="#FDE68A" />
     </g>
 
-    <!-- Animated Cloud Layer B (drifting left slowly) -->
-    <g class="cloud-layer-b" filter="url(#cloudBlur)" opacity="0.7">
-      <g id="cloudSetB">
-        <ellipse cx="320" cy="155" rx="95" ry="22" fill="#FFFFFF" />
-        <ellipse cx="360" cy="145" rx="58" ry="18" fill="#FFFFFF" />
-        <ellipse cx="110" cy="340" rx="130" ry="26" fill="#FFFFFF" opacity="0.7" />
-        <ellipse cx="760" cy="390" rx="140" ry="24" fill="#FFFFFF" opacity="0.75" />
-      </g>
-      <use href="#cloudSetB" x="880" />
+    <!-- Twinkling Stars -->
+    <g fill="#FFFFFF">
+      <circle class="star-1" cx="24"  cy="28"  r="1.6" />
+      <circle class="star-2" cx="122" cy="18"  r="1.3" />
+      <circle class="star-3" cx="268" cy="14"  r="1.8" fill="#FDE68A" />
+      <circle class="star-1" cx="460" cy="20"  r="1.4" />
+      <circle class="star-2" cx="645" cy="15"  r="1.7" fill="#93C5FD" />
+      <circle class="star-3" cx="760" cy="22"  r="1.3" />
+      <circle class="star-1" cx="18"  cy="145" r="1.5" fill="#FDE68A" />
+      <circle class="star-2" cx="29"  cy="290" r="1.4" />
+      <circle class="star-3" cx="16"  cy="415" r="1.7" fill="#93C5FD" />
+      <circle class="star-1" cx="852" cy="160" r="1.6" />
+      <circle class="star-2" cx="860" cy="310" r="1.8" fill="#FDE68A" />
+      <circle class="star-3" cx="826" cy="435" r="1.5" />
+      <circle class="star-1" cx="858" cy="495" r="1.4" fill="#93C5FD" />
+      <circle class="star-2" cx="814" cy="560" r="1.6" fill="#FDE68A" />
     </g>
 
-    <!-- Rolling Green Meadow Hills -->
-    <path d="M-10 506 Q190 466 420 512 T890 522 L890 898 L-10 898 Z" fill="url(#hillFarGrad)" />
-    <path d="M-10 564 Q250 520 540 578 T890 590 L890 898 L-10 898 Z" fill="url(#hillNearGrad)" />
-    <ellipse cx="220" cy="606" rx="340" ry="120" fill="url(#sunGlow)" />
+    <!-- Animated Shooting Star -->
+    <g transform="translate(868, 12)">
+      <line class="shooting-star" x1="0" y1="0" x2="42" y2="-22" stroke="#FDE68A" stroke-width="2" stroke-linecap="round" />
+    </g>
+
+    <!-- Drifting Twilight Mist -->
+    <g class="mist-a" filter="url(#mistBlur)" opacity="0.22">
+      <g id="mistSetA">
+        <ellipse cx="140" cy="70" rx="120" ry="26" fill="#60A5FA" />
+        <ellipse cx="640" cy="95" rx="135" ry="24" fill="#A78BFA" />
+        <ellipse cx="820" cy="420" rx="110" ry="24" fill="#60A5FA" />
+      </g>
+      <use href="#mistSetA" x="-880" />
+    </g>
+    <g class="mist-b" filter="url(#mistBlur)" opacity="0.16">
+      <g id="mistSetB">
+        <ellipse cx="320" cy="180" rx="115" ry="22" fill="#93C5FD" />
+        <ellipse cx="780" cy="520" rx="130" ry="26" fill="#818CF8" />
+      </g>
+      <use href="#mistSetB" x="880" />
+    </g>
+
+    <!-- Distant Midnight Hills & Horizon Lights -->
+    <path d="M-10 565 Q180 515 410 560 T890 545 L890 898 L-10 898 Z" fill="url(#horizonFar)" />
+    <path d="M-10 645 Q240 605 560 658 T890 638 L890 898 L-10 898 Z" fill="url(#horizonNear)" />
+
+    <g opacity="0.72">
+      <circle class="star-1" cx="22"  cy="690" r="1.8" fill="#FBBF24" />
+      <circle class="star-2" cx="28"  cy="760" r="1.4" fill="#60A5FA" />
+      <circle class="star-3" cx="824" cy="688" r="2.0" fill="#FBBF24" />
+      <circle class="star-1" cx="852" cy="732" r="1.6" fill="#60A5FA" />
+      <circle class="star-2" cx="836" cy="795" r="1.8" fill="#F59E0B" />
+      <circle class="star-3" cx="812" cy="842" r="1.5" fill="#93C5FD" />
+      <circle class="star-1" cx="145" cy="870" r="1.4" fill="#FBBF24" />
+      <circle class="star-2" cx="420" cy="872" r="1.5" fill="#60A5FA" />
+      <circle class="star-3" cx="688" cy="869" r="1.6" fill="#FBBF24" />
+    </g>
   </g>
 
   <!-- ==================== 2. MAIN BROWSER WINDOW ("MY PROFILE") ==================== -->
-  <!-- Crisp retro neo-brutalist left + bottom offset shadow -->
-  <rect x="38" y="45" width="744" height="814" rx="4" fill="#152A47" opacity="0.88" />
+  <rect x="38" y="45" width="744" height="814" rx="6" fill="#040814" opacity="0.86" />
+  <rect x="46" y="36" width="744" height="814" rx="6" fill="#FFFFFF" stroke="#0F2042" stroke-width="3.5" />
 
-  <!-- Main Window Body -->
-  <rect x="46" y="36" width="744" height="814" rx="4" fill="#FFFFFF" stroke="#224E8C" stroke-width="3.5" />
-
-  <!-- Window Title Bar Divider -->
-  <line x1="46" y1="84" x2="790" y2="84" stroke="#224E8C" stroke-width="3.5" />
+  <path d="M 48 42 Q 48 38 52 38 L 784 38 Q 788 38 788 42 L 788 84 L 48 84 Z" fill="url(#titleBarGrad)" />
+  <line x1="46" y1="84" x2="790" y2="84" stroke="#0F2042" stroke-width="3.5" />
 
   <!-- Window Traffic Light Buttons -->
   <g>
-    <circle cx="74" cy="60" r="8.5" fill="#FF3B30" />
-    <circle cx="71.5" cy="57.5" r="2.2" fill="#FFFFFF" opacity="0.45" />
-    <circle cx="100" cy="60" r="8.5" fill="#FFCC00" />
-    <circle cx="97.5" cy="57.5" r="2.2" fill="#FFFFFF" opacity="0.45" />
-    <circle cx="126" cy="60" r="8.5" fill="#28CD41" />
-    <circle cx="123.5" cy="57.5" r="2.2" fill="#FFFFFF" opacity="0.45" />
+    <circle cx="74" cy="61" r="8.5" fill="#FF453A" />
+    <circle cx="71.5" cy="58.5" r="2.2" fill="#FFFFFF" opacity="0.45" />
+    <circle cx="100" cy="61" r="8.5" fill="#FBBF24" />
+    <circle cx="97.5" cy="58.5" r="2.2" fill="#FFFFFF" opacity="0.45" />
+    <circle cx="126" cy="61" r="8.5" fill="#22C55E" />
+    <circle cx="123.5" cy="58.5" r="2.2" fill="#FFFFFF" opacity="0.45" />
   </g>
 
   <!-- EDIT HERE: Main Window Title -->
-  <text x="418" y="68" text-anchor="middle" class="retro-title" font-size="25" letter-spacing="4">MY PROFILE</text>
+  <text x="418" y="69" text-anchor="middle" class="retro-title" font-size="25" letter-spacing="4">MY PROFILE</text>
+  <text x="772" y="65" text-anchor="end" class="retro-mono" font-size="10.5" font-weight="700" opacity="0.58">NIGHT_OS // DEV</text>
 
   <!-- ==================== 3. LEFT SIDEBAR (SOCIALS, STATUS, LIKINGS) ==================== -->
-  <!-- EDIT HERE: Social Handles -->
   <g transform="translate(72, 104)">
-    <!-- GitHub Badge -->
-    <rect x="0" y="0" width="28" height="28" rx="7" fill="#1B1F24" />
+    <rect x="0" y="0" width="28" height="28" rx="7" fill="#0F172A" />
     <path d="M14 5.5c-4.7 0-8.5 3.8-8.5 8.5 0 3.76 2.44 6.95 5.82 8.07.42.08.58-.18.58-.41v-1.45c-2.37.52-2.87-1.14-2.87-1.14-.39-.98-.95-1.24-.95-1.24-.77-.53.06-.52.06-.52.86.06 1.31.88 1.31.88.76 1.3 1.99.93 2.48.71.08-.55.3-.93.54-1.14-1.89-.21-3.88-.95-3.88-4.21 0-.93.33-1.69.88-2.29-.09-.21-.38-1.08.08-2.25 0 0 .72-.23 2.34.87a8.15 8.15 0 0 1 4.26 0c1.62-1.1 2.34-.87 2.34-.87.46 1.17.17 2.04.08 2.25.55.6.88 1.36.88 2.29 0 3.27-1.99 4-3.89 4.2.31.26.58.78.58 1.58v2.34c0 .23.15.5.58.41 3.38-1.12 5.81-4.31 5.81-8.07 0-4.7-3.8-8.5-8.5-8.5z" fill="#FFFFFF" />
     <text x="38" y="19" class="retro-mono" font-size="13.5" font-weight="700">- HuyHoang2277</text>
 
-    <!-- Instagram Badge -->
     <g transform="translate(0, 38)">
       <rect x="0" y="0" width="28" height="28" rx="7" fill="url(#instaGrad)" />
       <rect x="5.5" y="5.5" width="17" height="17" rx="4.5" fill="none" stroke="#FFFFFF" stroke-width="2" />
@@ -322,15 +421,13 @@
     </g>
   </g>
 
-  <!-- EDIT HERE: Dev Status -->
   <g transform="translate(72, 198)">
     <text x="0" y="12" class="retro-title" font-size="20" letter-spacing="1.8">STATUS</text>
-    <line x1="0" y1="19" x2="122" y2="19" stroke="#224E8C" stroke-width="2.5" />
+    <line x1="0" y1="19" x2="122" y2="19" stroke="#1D56A8" stroke-width="2.5" />
 
-    <!-- Live green pulsing indicator -->
     <g transform="translate(8, 39)">
-      <circle cx="0" cy="0" r="4.5" fill="#28CD41" class="status-pulse" />
-      <circle cx="0" cy="0" r="4.2" fill="#28CD41" />
+      <circle cx="0" cy="0" r="4.5" fill="#22C55E" class="status-pulse" />
+      <circle cx="0" cy="0" r="4.2" fill="#22C55E" />
     </g>
     <text x="20" y="43" class="retro-mono" font-size="12.5" font-weight="700">SE Student @ HaUI</text>
 
@@ -338,31 +435,27 @@
     <text x="3" y="83" class="retro-mono" font-size="12.5" font-weight="700">&gt; Learning everyday!</text>
   </g>
 
-  <!-- EDIT HERE: Likings / Hobbies -->
   <g transform="translate(72, 304)">
     <text x="0" y="12" class="retro-title" font-size="21" letter-spacing="1.8">Likings</text>
-    <line x1="0" y1="19" x2="132" y2="19" stroke="#224E8C" stroke-width="2.5" />
+    <line x1="0" y1="19" x2="132" y2="19" stroke="#1D56A8" stroke-width="2.5" />
 
-    <!-- Music + animated pixel note -->
     <text x="0" y="44" class="retro-mono" font-size="17" font-weight="700">- Music</text>
     <g transform="translate(92, 28)">
       <g class="music-bob">
-        <path d="M5 13V4l10-2v9" fill="none" stroke="#111827" stroke-width="2.3" stroke-linejoin="round" />
-        <ellipse cx="3.2" cy="13.5" rx="3.2" ry="2.3" fill="#111827" />
-        <ellipse cx="13.2" cy="11.5" rx="3.2" ry="2.3" fill="#111827" />
+        <path d="M5 13V4l10-2v9" fill="none" stroke="#0F172A" stroke-width="2.3" stroke-linejoin="round" />
+        <ellipse cx="3.2" cy="13.5" rx="3.2" ry="2.3" fill="#0F172A" />
+        <ellipse cx="13.2" cy="11.5" rx="3.2" ry="2.3" fill="#0F172A" />
       </g>
     </g>
 
-    <!-- Coding + pixel # -->
     <text x="0" y="71" class="retro-mono" font-size="17" font-weight="700">- Coding</text>
     <g transform="translate(102, 57)">
-      <path d="M4 1L2 14 M10.5 1L8.5 14 M0 5H13 M-0.5 10H12.5" stroke="#111827" stroke-width="2.1" stroke-linecap="square" />
+      <path d="M4 1L2 14 M10.5 1L8.5 14 M0 5H13 M-0.5 10H12.5" stroke="#0F172A" stroke-width="2.1" stroke-linecap="square" />
     </g>
 
-    <!-- Gaming + animated pixel Space Invader -->
     <text x="0" y="98" class="retro-mono" font-size="17" font-weight="700">- Gaming</text>
     <g transform="translate(100, 82)">
-      <g class="invader-hop" fill="#111827">
+      <g class="invader-hop" fill="#0F172A">
         <rect x="4"  y="0"  width="2" height="2" />
         <rect x="16" y="0"  width="2" height="2" />
         <rect x="6"  y="2"  width="2" height="2" />
@@ -383,153 +476,114 @@
     </g>
   </g>
 
-  <!-- ==================== 4. MIDDLE SECTION: EDUCATION TIMELINE & FLOWCHART ==================== -->
-  <!-- EDIT HERE: Education Timeline -->
+  <!-- ==================== 4. MIDDLE LEFT: EDUCATION TIMELINE ==================== -->
   <g transform="translate(72, 422)">
     <text x="0" y="18" class="retro-title" font-size="24" letter-spacing="2">EDUCATION</text>
 
-    <!-- Solid timeline line + marching dashed future extension -->
-    <line x1="78" y1="62" x2="318" y2="62" stroke="#224E8C" stroke-width="2.2" />
-    <line x1="324" y1="62" x2="438" y2="62" stroke="#224E8C" stroke-width="2.2" stroke-dasharray="7 6" class="dash-march" />
+    <line x1="78" y1="62" x2="312" y2="62" stroke="#1D56A8" stroke-width="2.2" />
+    <line x1="318" y1="62" x2="424" y2="62" stroke="#1D56A8" stroke-width="2.2" stroke-dasharray="7 6" class="dash-march" />
 
-    <!-- Node 1: High School (2020 - 2023) -->
     <text x="78" y="45" text-anchor="middle" class="retro-mono" font-size="11.5" font-weight="700">2020 - 2023</text>
-    <circle cx="78" cy="62" r="5.5" fill="#FFFFFF" stroke="#224E8C" stroke-width="2.5" />
+    <circle cx="78" cy="62" r="5.5" fill="#FFFFFF" stroke="#0F2042" stroke-width="2.5" />
     <text x="78" y="83" text-anchor="middle" class="retro-mono" font-size="11" font-weight="900">THPT LE HONG PHONG</text>
-    <text x="78" y="98" text-anchor="middle" class="retro-mono" font-size="10.5" font-weight="700" opacity="0.88">THAI NGUYEN</text>
+    <text x="78" y="98" text-anchor="middle" class="retro-mono" font-size="10.5" font-weight="700" opacity="0.85">THAI NGUYEN</text>
 
-    <!-- Node 2: HaUI Software Engineering (2023 - 2027, Current) -->
-    <text x="318" y="45" text-anchor="middle" class="retro-mono" font-size="11.5" font-weight="700">2023 - 2027</text>
-    <g transform="translate(318, 62)">
-      <circle cx="0" cy="0" r="6" fill="none" stroke="#2B6BC0" stroke-width="1.8" class="node-pulse" />
-      <circle cx="0" cy="0" r="5.5" fill="#FFFFFF" stroke="#224E8C" stroke-width="2.5" />
+    <text x="312" y="45" text-anchor="middle" class="retro-mono" font-size="11.5" font-weight="700">2023 - 2027</text>
+    <g transform="translate(312, 62)">
+      <circle cx="0" cy="0" r="6" fill="none" stroke="#1D56A8" stroke-width="1.8" class="node-pulse" />
+      <circle cx="0" cy="0" r="5.5" fill="#FFFFFF" stroke="#0F2042" stroke-width="2.5" />
     </g>
-    <text x="318" y="83" text-anchor="middle" class="retro-mono" font-size="11" font-weight="900">HaUI (HANOI UNIV. OF INDUSTRY)</text>
-    <text x="318" y="98" text-anchor="middle" class="retro-mono" font-size="10.5" font-weight="700" opacity="0.88">SOFTWARE ENGINEERING</text>
+    <text x="312" y="83" text-anchor="middle" class="retro-mono" font-size="11" font-weight="900">HaUI (HANOI UNIV. OF INDUSTRY)</text>
+    <text x="312" y="98" text-anchor="middle" class="retro-mono" font-size="10.5" font-weight="700" opacity="0.85">SOFTWARE ENGINEERING</text>
   </g>
 
-  <!-- EDIT HERE: Connected Focus Pills Flowchart -->
-  <g>
-    <line x1="704" y1="432" x2="704" y2="448" stroke="#111827" stroke-width="1.8" />
-    <line x1="658" y1="474" x2="658" y2="490" stroke="#111827" stroke-width="1.8" />
-    <line x1="696" y1="516" x2="696" y2="532" stroke="#111827" stroke-width="1.8" />
-
-    <rect x="610" y="406" width="154" height="26" rx="13" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
-    <text x="687" y="423" text-anchor="middle" class="pill-text">BACKEND DEV</text>
-
-    <rect x="634" y="448" width="128" height="26" rx="13" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
-    <text x="698" y="465" text-anchor="middle" class="pill-text">WEB &amp; UI</text>
-
-    <rect x="576" y="490" width="144" height="26" rx="13" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
-    <text x="648" y="507" text-anchor="middle" class="pill-text">DATABASES</text>
-
-    <rect x="618" y="532" width="146" height="26" rx="13" fill="#FFFFFF" stroke="#111827" stroke-width="2" />
-    <text x="691" y="549" text-anchor="middle" class="pill-text">DEVOPS &amp; GIT</text>
-  </g>
-
-  <!-- ==================== 5. BOTTOM SECTION: 4-ROW SKILLS WITH REAL FRAMEWORK LOGOS ==================== -->
-  <!-- EDIT HERE: Skills (4 Separate Rows with Authentic Tech Vector Logos) -->
+  <!-- ==================== 5. BOTTOM LEFT: 4-ROW SKILLS WITH REAL FRAMEWORK LOGOS ==================== -->
   <g transform="translate(72, 538)">
     <text x="0" y="16" class="retro-title" font-size="22" letter-spacing="2">SKILLS</text>
-    <line x1="0" y1="23" x2="116" y2="23" stroke="#224E8C" stroke-width="2.5" />
+    <line x1="0" y1="23" x2="116" y2="23" stroke="#1D56A8" stroke-width="2.5" />
 
-    <!-- ROW 1: BACKEND (Java, Spring Boot, Python, JavaScript) -->
+    <!-- ROW 1: BACKEND -->
     <g transform="translate(0, 34)">
-      <rect x="0" y="7" width="88" height="24" rx="5" fill="#EBF4FF" stroke="#224E8C" stroke-width="1.6" />
+      <rect x="0" y="7" width="88" height="24" rx="5" fill="#EEF4FF" stroke="#1D56A8" stroke-width="1.6" />
       <text x="44" y="23" text-anchor="middle" class="skill-cat">BACKEND</text>
-
       <g transform="translate(106, 0)">
         <g class="sk-r1">
-          <!-- Java Logo (Steaming Coffee Cup) -->
+          <!-- Java -->
           <g transform="translate(0, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#FFF9F2" />
-            <!-- Orange steam wisps -->
             <path d="M17.5 16.5 C15 14 20.5 12 18 8.5" fill="none" stroke="#E76F00" stroke-width="1.8" stroke-linecap="round" />
             <path d="M21.5 16 C19.8 14 23.8 12.2 21.8 9.8" fill="none" stroke="#E76F00" stroke-width="1.6" stroke-linecap="round" />
-            <!-- Blue cup + handle -->
             <path d="M11 19 H24.5 V24 C24.5 26.8 22 28.5 17.8 28.5 C13.5 28.5 11 26.8 11 24 Z" fill="#5382A1" />
             <path d="M24.5 20 H27.2 C28.6 20 29.2 21.1 29.2 22.3 C29.2 23.6 28.4 24.7 27 24.7 H24.5" fill="none" stroke="#5382A1" stroke-width="1.9" stroke-linecap="round" />
-            <!-- Saucer wave -->
             <path d="M9.5 30.8 Q18.5 33.2 27.5 30.5" fill="none" stroke="#E76F00" stroke-width="1.8" stroke-linecap="round" />
-            <text x="19" y="50" text-anchor="middle" class="skill-cap">Java</text>
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">Java</text>
           </g>
-
-          <!-- Spring Boot Logo (Green Power/Leaf Emblem) -->
+          <!-- Spring Boot -->
           <g transform="translate(68, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#F2FBF0" />
-            <!-- Iconic green rounded hexagon/circle -->
             <path d="M19 6.5 L29.5 12.5 L29.5 25.5 L19 31.5 L8.5 25.5 L8.5 12.5 Z" fill="#6DB33F" />
-            <!-- White Spring leaf inside -->
             <path d="M13 24.5 C13 17 18.5 13 25 12.5 C24.5 19.5 20.5 24.8 13 24.5 Z" fill="#FFFFFF" />
             <path d="M12.5 25 C16.5 21.5 20.5 18 24 13.8" fill="none" stroke="#6DB33F" stroke-width="1.7" stroke-linecap="round" />
-            <text x="19" y="50" text-anchor="middle" class="skill-cap">Spring</text>
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">Spring</text>
           </g>
-
-          <!-- Python Logo (Dual Blue & Yellow Interlocking Snakes) -->
+          <!-- Python -->
           <g transform="translate(136, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#1E293B" />
-            <!-- Top-left Blue Snake -->
             <path d="M18.8 7.5 C13.8 7.5 14 10.5 14 10.5 V13.5 H19.2 V14.8 H11.5 C11.5 14.8 8 14.5 8 19.4 C8 24.3 11 24 11 24 H13.2 V21.2 C13.2 21.2 13 18 16.3 18 H21.6 C21.6 18 24.2 18 24.2 15.2 V10.7 C24.2 10.7 24.6 7.5 18.8 7.5 Z" fill="#3776AB" />
             <circle cx="16.4" cy="10.4" r="1.2" fill="#FFFFFF" />
-            <!-- Bottom-right Yellow Snake -->
             <path d="M19.2 30.5 C24.2 30.5 24 27.5 24 27.5 V24.5 H18.8 V23.2 H26.5 C26.5 23.2 30 23.5 30 18.6 C30 13.7 27 14 27 14 H24.8 V16.8 C24.8 16.8 25 20 21.7 20 H16.4 C16.4 20 13.8 20 13.8 22.8 V27.3 C13.8 27.3 13.4 30.5 19.2 30.5 Z" fill="#FFD43B" />
             <circle cx="21.6" cy="27.6" r="1.2" fill="#1E293B" />
-            <text x="19" y="50" text-anchor="middle" class="skill-cap">Python</text>
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">Python</text>
           </g>
-
-          <!-- JavaScript Official Square Logo -->
+          <!-- JavaScript -->
           <g transform="translate(204, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#F7DF1E" />
             <text x="32.5" y="31.5" text-anchor="end" font-family="'Segoe UI','Arial Black',sans-serif" font-size="16" font-weight="900" fill="#111827" letter-spacing="-0.8">JS</text>
-            <text x="19" y="50" text-anchor="middle" class="skill-cap">JS</text>
+            <text x="19" y="49" text-anchor="middle" class="skill-cap">JS</text>
           </g>
         </g>
       </g>
     </g>
 
-    <!-- ROW 2: FRONTEND (HTML5, CSS3, Tailwind CSS, Bootstrap) -->
+    <!-- ROW 2: FRONTEND -->
     <g transform="translate(0, 90)">
-      <rect x="0" y="7" width="88" height="24" rx="5" fill="#EBF4FF" stroke="#224E8C" stroke-width="1.6" />
+      <rect x="0" y="7" width="88" height="24" rx="5" fill="#EEF4FF" stroke="#1D56A8" stroke-width="1.6" />
       <text x="44" y="23" text-anchor="middle" class="skill-cat">FRONTEND</text>
-
       <g transform="translate(106, 0)">
         <g class="sk-r2">
-          <!-- HTML5 Shield Logo -->
+          <!-- HTML5 -->
           <g transform="translate(0, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#FFF5F2" />
             <path d="M9 7.5 L29 7.5 L27.2 27.2 L19 30.2 L10.8 27.2 Z" fill="#E34F26" />
             <path d="M19 9.5 H26.9 L25.4 25.8 L19 28.1 Z" fill="#EF652A" />
             <path d="M13 13 H25 L24.6 16 H16.2 L16.5 19 H24.3 L23.5 25.4 L19 26.8 L14.5 25.4 L14.2 22.2 H17.1 L17.3 23.6 L19 24.1 L20.8 23.6 L21 21.6 H13.8 Z" fill="#FFFFFF" />
             <text x="19" y="49" text-anchor="middle" class="skill-cap">HTML5</text>
           </g>
-
-          <!-- CSS3 Shield Logo -->
+          <!-- CSS3 -->
           <g transform="translate(68, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#F0F7FF" />
             <path d="M9 7.5 L29 7.5 L27.2 27.2 L19 30.2 L10.8 27.2 Z" fill="#1572B6" />
             <path d="M19 9.5 H26.9 L25.4 25.8 L19 28.1 Z" fill="#33A9DC" />
             <path d="M13 13 H25 L24.2 25.4 L19 26.9 L13.8 25.4 L13.5 22.1 H16.4 L16.6 23.5 L19 24.2 L21.4 23.5 L21.7 20.8 H14.8 L14.5 18.1 H21.9 L22.1 15.8 H13.3 Z" fill="#FFFFFF" />
             <text x="19" y="49" text-anchor="middle" class="skill-cap">CSS3</text>
           </g>
-
-          <!-- Tailwind CSS Wave Logo -->
+          <!-- Tailwind CSS -->
           <g transform="translate(136, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#0F172A" />
             <path d="M13 17.5 C13.8 13.6 16.3 12 19.5 12 C23.2 12 24.3 14.7 26 15.2 C27.2 15.5 28.3 15 29.4 13.8 C28.6 17.7 26.1 19.3 22.9 19.3 C19.2 19.3 18.1 16.6 16.4 16.1 C15.2 15.8 14.1 16.3 13 17.5 Z" fill="#38BDF8" />
             <path d="M8.6 24.5 C9.4 20.6 11.9 19 15.1 19 C18.8 19 19.9 21.7 21.6 22.2 C22.8 22.5 23.9 22 25 20.8 C24.2 24.7 21.7 26.3 18.5 26.3 C14.8 26.3 13.7 23.6 12 23.1 C10.8 22.8 9.7 23.3 8.6 24.5 Z" fill="#38BDF8" />
             <text x="19" y="49" text-anchor="middle" class="skill-cap">Tailwind</text>
           </g>
-
-          <!-- Bootstrap Logo (Purple Squircle B) -->
+          <!-- Bootstrap -->
           <g transform="translate(204, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#7952B3" />
             <path d="M13 10.5 H20.2 C23.5 10.5 25.4 12.1 25.4 14.7 C25.4 16.5 24.3 17.9 22.4 18.4 C24.8 18.9 26.2 20.5 26.2 22.8 C26.2 25.8 23.9 27.5 20.2 27.5 H13 Z M16.3 17.3 H19.6 C21.3 17.3 22.2 16.5 22.2 15.1 C22.2 13.8 21.3 13.1 19.6 13.1 H16.3 Z M16.3 24.9 H20 C21.9 24.9 22.9 24.1 22.9 22.5 C22.9 20.9 21.8 19.9 19.9 19.9 H16.3 Z" fill="#FFFFFF" />
             <text x="19" y="49" text-anchor="middle" class="skill-cap">Bootstrap</text>
@@ -538,45 +592,36 @@
       </g>
     </g>
 
-    <!-- ROW 3: DATABASE (MySQL, MongoDB, Redis) -->
+    <!-- ROW 3: DATABASE -->
     <g transform="translate(0, 146)">
-      <rect x="0" y="7" width="88" height="24" rx="5" fill="#EBF4FF" stroke="#224E8C" stroke-width="1.6" />
+      <rect x="0" y="7" width="88" height="24" rx="5" fill="#EEF4FF" stroke="#1D56A8" stroke-width="1.6" />
       <text x="44" y="23" text-anchor="middle" class="skill-cat">DATABASE</text>
-
       <g transform="translate(106, 0)">
         <g class="sk-r3">
-          <!-- MySQL Logo (Dolphin Silhouette + Accent) -->
+          <!-- MySQL -->
           <g transform="translate(0, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#F0F8FF" />
-            <!-- Leaping MySQL dolphin silhouette -->
             <path d="M9.5 24.5 C9.5 16 14 9.5 21 9.5 C24.5 9.5 27.2 11.4 28.4 13.6 C26.8 13.2 25.4 13.5 24.5 14.2 C25.6 15.6 25.8 17.8 24.6 19.8 C22.8 18.6 21 18.5 19.5 19.5 C17.6 20.8 17.4 23.2 18.6 25.2 C16 25.4 13.8 24.4 12.6 22.6 C12 24.2 11 25.2 9.5 24.5 Z" fill="#00758F" />
             <circle cx="23.2" cy="12.5" r="0.9" fill="#FFFFFF" />
-            <!-- SQL accent bar -->
             <path d="M10 28.8 H28" stroke="#F29111" stroke-width="2.6" stroke-linecap="round" />
             <text x="19" y="49" text-anchor="middle" class="skill-cap">MySQL</text>
           </g>
-
-          <!-- MongoDB Logo (Iconic Bright Green Leaf) -->
+          <!-- MongoDB -->
           <g transform="translate(68, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#023430" />
             <path d="M19 6.5 C19 6.5 26 12.6 26 20.5 C26 25.5 22.5 28.6 19.8 29.8 L19 32 L18.2 29.8 C15.5 28.6 12 25.5 12 20.5 C12 12.6 19 6.5 19 6.5 Z" fill="#00ED64" />
             <path d="M19 9.5 V29.6" stroke="#023430" stroke-width="1.6" stroke-linecap="round" />
             <text x="19" y="49" text-anchor="middle" class="skill-cap">MongoDB</text>
           </g>
-
-          <!-- Redis Logo (Stacked Isometric Crimson Cubes) -->
+          <!-- Redis -->
           <g transform="translate(136, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#FFF5F5" />
-            <!-- Bottom layer -->
             <path d="M8.5 24.8 L19 29.5 L29.5 24.8 L29.5 22.2 L19 26.8 L8.5 22.2 Z" fill="#A41E11" />
-            <!-- Mid layer -->
             <path d="M8.5 20.8 L19 25.4 L29.5 20.8 L29.5 18.2 L19 22.8 L8.5 18.2 Z" fill="#C62828" />
-            <!-- Top diamond -->
             <path d="M19 10.5 L29.5 15.2 L19 19.8 L8.5 15.2 Z" fill="#DC382D" />
-            <!-- Iconic tiny white Redis emblems on top -->
             <circle cx="19" cy="13.4" r="1.4" fill="#FFFFFF" />
             <rect x="22.2" y="14.5" width="2.5" height="2" fill="#FFFFFF" />
             <polygon points="13.8,15.5 16.5,14.5 16.2,16.8" fill="#FFFFFF" />
@@ -586,18 +631,16 @@
       </g>
     </g>
 
-    <!-- ROW 4: DEVOPS & TOOLS (Docker, Git, VS Code, Postman) -->
+    <!-- ROW 4: DEVOPS & TOOLS -->
     <g transform="translate(0, 202)">
-      <rect x="0" y="7" width="88" height="24" rx="5" fill="#EBF4FF" stroke="#224E8C" stroke-width="1.6" />
+      <rect x="0" y="7" width="88" height="24" rx="5" fill="#EEF4FF" stroke="#1D56A8" stroke-width="1.6" />
       <text x="44" y="23" text-anchor="middle" class="skill-cat">DEVOPS</text>
-
       <g transform="translate(106, 0)">
         <g class="sk-r4">
-          <!-- Docker Logo (Blue Whale + Containers) -->
+          <!-- Docker -->
           <g transform="translate(0, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#F0F9FF" />
-            <!-- Stacked containers -->
             <g fill="#2496ED">
               <rect x="11.2" y="15.2" width="3.2" height="2.8" rx="0.4" />
               <rect x="15.1" y="15.2" width="3.2" height="2.8" rx="0.4" />
@@ -606,19 +649,16 @@
               <rect x="15.1" y="11.7" width="3.2" height="2.8" rx="0.4" />
               <rect x="19"   y="11.7" width="3.2" height="2.8" rx="0.4" />
               <rect x="19"   y="8.2"  width="3.2" height="2.8" rx="0.4" />
-              <!-- Whale body + tail -->
               <path d="M7.5 19.2 H27.2 C28.2 17.5 29.7 17.1 30.9 17.7 C31.4 18.8 30.8 20.1 29.7 20.7 C28.2 26 23.6 29 17.6 29 C11.4 29 7.6 25.4 7.5 19.2 Z" />
             </g>
             <circle cx="13.5" cy="23.5" r="1.1" fill="#FFFFFF" />
             <text x="19" y="49" text-anchor="middle" class="skill-cap">Docker</text>
           </g>
-
-          <!-- Git Logo (Orange Rotated Diamond + Branch Nodes) -->
+          <!-- Git -->
           <g transform="translate(68, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#FFF5F3" />
             <rect x="10.2" y="10.2" width="17.6" height="17.6" rx="3" transform="rotate(45 19 19)" fill="#F05032" />
-            <!-- White git branch + commit nodes -->
             <line x1="15.5" y1="12.5" x2="22.5" y2="19.5" stroke="#FFFFFF" stroke-width="2" />
             <line x1="18.2" y1="15.2" x2="18.2" y2="24" stroke="#FFFFFF" stroke-width="2" />
             <circle cx="18.2" cy="15.2" r="2.2" fill="#FFFFFF" />
@@ -626,10 +666,9 @@
             <circle cx="22.5" cy="19.5" r="2.2" fill="#FFFFFF" />
             <text x="19" y="49" text-anchor="middle" class="skill-cap">Git</text>
           </g>
-
-          <!-- VS Code Logo (Blue Folded Infinity Ribbon) -->
+          <!-- VS Code -->
           <g transform="translate(136, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#EFF6FF" />
             <path d="M24.8 8 L29.2 10.1 V27.9 L24.8 30 L13.8 19 Z" fill="#0065A9" />
             <path d="M24.8 8 L9.5 22.3 L11.7 24.4 L24.8 14.5 Z" fill="#007ACC" />
@@ -637,13 +676,11 @@
             <path d="M24.8 8 L29.2 10.1 V27.9 L24.8 30 Z" fill="#29A8FF" opacity="0.88" />
             <text x="19" y="49" text-anchor="middle" class="skill-cap">VSCode</text>
           </g>
-
-          <!-- Postman Logo (Orange Circle + Space Astronaut Silhouette) -->
+          <!-- Postman -->
           <g transform="translate(204, 0)">
-            <rect x="0" y="0" width="38" height="38" rx="6" fill="#111827" />
+            <rect x="0" y="0" width="38" height="38" rx="6" fill="#0F172A" />
             <rect x="2.5" y="2.5" width="33" height="33" rx="4" fill="#FFF4EF" />
             <circle cx="19" cy="19" r="12.2" fill="#FF6C37" />
-            <!-- Crisp white Postman stylized rocket/astronaut dial -->
             <circle cx="21" cy="16.2" r="4.6" fill="#FFFFFF" />
             <circle cx="22.1" cy="15.3" r="1.9" fill="#FF6C37" />
             <path d="M11.5 22.8 L17.6 17.8 L20.4 20.6 L14.8 26.2 Z" fill="#FFFFFF" />
@@ -655,159 +692,269 @@
     </g>
   </g>
 
-  <!-- EDIT HERE: Featured Project Slot -->
+  <!-- EDIT HERE: Featured HD-2D Portfolio Banner Row -->
   <g transform="translate(72, 804)">
-    <rect x="0" y="0" width="496" height="28" rx="6" fill="#F4F8FF" stroke="#224E8C" stroke-width="1.8" stroke-dasharray="5 4" />
-    <text x="14" y="18.5" class="retro-title" font-size="11.5" letter-spacing="0.8">PINNED PROJECT:</text>
-    <text x="136" y="18.5" class="retro-mono" font-size="11.5" font-weight="700" opacity="0.85">Coming soon — crafting something cool...</text>
+    <rect x="0" y="0" width="434" height="28" rx="6" fill="#F1F6FF" stroke="#1D56A8" stroke-width="1.8" stroke-dasharray="5 4" />
+    <text x="14" y="18.5" class="retro-title" font-size="11.5" letter-spacing="0.6">★ HD-2D PORTFOLIO:</text>
+    <text x="156" y="18.5" class="retro-mono" font-size="11.5" font-weight="700">hd2d-portfolio.vercel.app</text>
   </g>
 
-  <!-- GITHUB QR CODE (Real scannable QR for https://github.com/HuyHoang2277) -->
-  <g transform="translate(12, 0)">
-    <text x="645" y="660" text-anchor="middle" class="retro-title" font-size="15.5" letter-spacing="1.2">GITHUB HERE</text>
+  <!-- ==================== 6A. RIGHT WIDGET 1: "TERMINAL.SH" (LIVE ERROR -> FIX -> PASS LOOP) ==================== -->
+  <g filter="url(#widgetShadow)">
+    <g clip-path="url(#termClip)">
+      <!-- Title Bar (26px tall) with Dynamic Status Badge (RUN -> ERR -> OK) -->
+      <rect x="526" y="406" width="248" height="26" fill="url(#titleBarGrad)" />
+      <circle cx="540" cy="419" r="4.2" fill="#FF453A" />
+      <circle cx="553" cy="419" r="4.2" fill="#FBBF24" />
+      <circle cx="566" cy="419" r="4.2" fill="#22C55E" />
+      <text x="646" y="423" text-anchor="middle" class="retro-title" font-size="10.5" letter-spacing="1.4">TERMINAL.SH</text>
 
-    <!-- White Quiet Zone behind QR -->
-    <rect x="593" y="668" width="104" height="104" rx="4" fill="#FFFFFF" stroke="#E5EEF9" stroke-width="1.5" />
+      <!-- Live Titlebar Status Pill -->
+      <g class="st-run" transform="translate(724, 411)">
+        <rect x="0" y="0" width="40" height="15" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1" />
+        <text x="20" y="10.8" text-anchor="middle" font-family="'Consolas',monospace" font-size="8.5" font-weight="900" fill="#B45309">RUN</text>
+      </g>
+      <g class="st-err" transform="translate(724, 411)">
+        <rect x="0" y="0" width="40" height="15" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1" />
+        <text x="20" y="10.8" text-anchor="middle" font-family="'Consolas',monospace" font-size="8.5" font-weight="900" fill="#DC2626">ERR</text>
+      </g>
+      <g class="st-ok" transform="translate(724, 411)">
+        <rect x="0" y="0" width="40" height="15" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1" />
+        <text x="20" y="10.8" text-anchor="middle" font-family="'Consolas',monospace" font-size="8.5" font-weight="900" fill="#15803D">PASS</text>
+      </g>
+      <line x1="526" y1="432" x2="774" y2="432" stroke="#0F2042" stroke-width="2.2" />
 
-    <!-- Authentic 25x25 ISO-18004 QR Code (scaled 3.6x = 90x90) -->
-    <g transform="translate(600, 675) scale(3.6)">
-      <path fill="#111827" d="M0 0h7v1h-7zM9 0h5v1h-5zM16 0h1v1h-1zM18 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM14 1h3v1h-3zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h4v1h-4zM14 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h3v1h-3zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM13 3h1v1h-1zM18 3h1v1h-1zM20 3h3v1h-3zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h5v1h-5zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h3v1h-3zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM12 5h5v1h-5zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h7v1h-7zM9 7h4v1h-4zM14 7h1v1h-1zM0 8h5v1h-5zM6 8h4v1h-4zM14 8h2v1h-2zM17 8h1v1h-1zM19 8h1v1h-1zM21 8h1v1h-1zM23 8h1v1h-1zM2 9h2v1h-2zM5 9h1v1h-1zM7 9h1v1h-1zM11 9h3v1h-3zM16 9h1v1h-1zM19 9h1v1h-1zM23 9h1v1h-1zM1 10h2v1h-2zM4 10h3v1h-3zM8 10h1v1h-1zM10 10h1v1h-1zM15 10h1v1h-1zM19 10h3v1h-3zM23 10h2v1h-2zM0 11h5v1h-5zM7 11h2v1h-2zM11 11h1v1h-1zM16 11h4v1h-4zM24 11h1v1h-1zM1 12h1v1h-1zM3 12h1v1h-1zM6 12h1v1h-1zM8 12h3v1h-3zM12 12h3v1h-3zM17 12h2v1h-2zM20 12h1v1h-1zM22 12h3v1h-3zM0 13h2v1h-2zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM14 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM0 14h1v1h-1zM5 14h2v1h-2zM9 14h1v1h-1zM12 14h1v1h-1zM14 14h2v1h-2zM17 14h5v1h-5zM23 14h2v1h-2zM0 15h1v1h-1zM2 15h1v1h-1zM7 15h5v1h-5zM14 15h1v1h-1zM18 15h3v1h-3zM24 15h1v1h-1zM0 16h1v1h-1zM2 16h2v1h-2zM6 16h2v1h-2zM9 16h12v1h-12zM22 16h1v1h-1zM8 17h1v1h-1zM11 17h1v1h-1zM13 17h4v1h-4zM20 17h2v1h-2zM0 18h7v1h-7zM8 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h3v1h-3zM0 19h1v1h-1zM6 19h1v1h-1zM9 19h2v1h-2zM12 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM20 19h2v1h-2zM23 19h1v1h-1zM0 20h1v1h-1zM2 20h3v1h-3zM6 20h1v1h-1zM8 20h1v1h-1zM12 20h1v1h-1zM14 20h7v1h-7zM22 20h2v1h-2zM0 21h1v1h-1zM2 21h3v1h-3zM6 21h1v1h-1zM8 21h1v1h-1zM11 21h1v1h-1zM13 21h1v1h-1zM17 21h2v1h-2zM20 21h5v1h-5zM0 22h1v1h-1zM2 22h3v1h-3zM6 22h1v1h-1zM8 22h2v1h-2zM21 22h2v1h-2zM24 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM11 23h1v1h-1zM16 23h1v1h-1zM19 23h3v1h-3zM24 23h1v1h-1zM0 24h7v1h-7zM8 24h2v1h-2zM11 24h4v1h-4zM18 24h7v1h-7z" />
-    </g>
+      <!-- Midnight Terminal Body -->
+      <rect x="526" y="432" width="248" height="198" fill="#0B1120" />
 
-    <!-- Subtle animated blue laser scan across QR -->
-    <g clip-path="url(#qrClip)">
-      <rect x="600" y="675" width="90" height="4" fill="#2B6BC0" opacity="0.55" class="qr-scan" />
-    </g>
+      <!-- Animated "Giá như..." Error -> Fix -> Move On Cycle -->
+      <g transform="translate(538, 450)">
+        <!-- Step 1: Run memories -->
+        <text class="term-txt tl-1" x="0" y="0">
+          <tspan fill="#22C55E">$</tspan><tspan fill="#F8FAFC"> ./run_memories.sh</tspan>
+        </text>
 
-    <!-- Cute animated lime-yellow hand-drawn curved arrow -->
-    <g transform="translate(704, 680)">
-      <g class="arrow-bob" fill="none" stroke="#C5DF2B" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M40 4 C40 24, 24 38, 6 40" />
-        <path d="M16 30 L4 40 L18 48" />
+        <!-- Step 2: Comment -->
+        <text class="term-txt tl-2" x="0" y="15.5" fill="#94A3B8" font-style="italic">// giá như ngày đó...</text>
+
+        <!-- Step 3-5: RED ERROR BLOCK -->
+        <g class="tl-3">
+          <rect x="-5" y="21.5" width="234" height="46" rx="4" fill="#EF4444" opacity="0.14" />
+          <line x1="-5" y1="22.5" x2="-5" y2="66.5" stroke="#EF4444" stroke-width="2.4" />
+          <text class="term-txt" x="2" y="33.5" fill="#F87171">[ERR] CannotRewindException</text>
+        </g>
+        <text class="term-txt tl-4" x="8" y="48.5" fill="#FCA5A5">at GiaNhu.java:365</text>
+        <text class="term-txt tl-5" x="2" y="63.5" fill="#EF4444">✗ ROLLBACK FAILED (read-only)</text>
+
+        <!-- Step 6-8: EDIT HEART & MOVE ON -->
+        <text class="term-txt tl-6" x="0" y="83">
+          <tspan fill="#22C55E">$</tspan><tspan fill="#F8FAFC"> vim heart.java</tspan>
+        </text>
+        <text class="term-txt tl-7" x="0" y="98.5">
+          <tspan fill="#F87171">- </tspan><tspan fill="#FCA5A5">while (missYou) wait();</tspan>
+        </text>
+        <text class="term-txt tl-8" x="0" y="114">
+          <tspan fill="#4ADE80">+ </tspan><tspan fill="#FDE68A">keepWalking();</tspan><tspan fill="#7DD3FC"> // ổn thôi</tspan>
+        </text>
+
+        <!-- Step 9-10: GREEN SUCCESS BLOCK -->
+        <g class="tl-9">
+          <rect x="-5" y="121" width="234" height="33" rx="4" fill="#22C55E" opacity="0.14" />
+          <line x1="-5" y1="122" x2="-5" y2="153" stroke="#22C55E" stroke-width="2.4" />
+          <text class="term-txt" x="2" y="133.5" fill="#4ADE80">✓ BUILD OK (vẫn ổn mà)</text>
+        </g>
+        <text class="term-txt tl-10" x="2" y="148.5" fill="#86EFAC">● Status: moving forward...</text>
+
+        <!-- Step 11: Commit & Blinking Cursor -->
+        <g class="tl-11">
+          <text class="term-txt" x="0" y="168.5">
+            <tspan fill="#22C55E">$</tspan><tspan fill="#F8FAFC"> git commit -m "move on"</tspan>
+          </text>
+          <rect x="150" y="159" width="7" height="11.5" fill="#22C55E" class="caret-blink" />
+        </g>
       </g>
     </g>
-
-    <text x="645" y="790" text-anchor="middle" class="retro-mono" font-size="10" font-weight="700" opacity="0.72">SCAN FOR REPOS</text>
+    <rect x="526" y="406" width="248" height="224" rx="10" ry="10" fill="none" stroke="#0F2042" stroke-width="2.4" />
   </g>
 
-  <!-- ==================== 6. OVERLAPPING FLOATING WINDOW ("WWW.ABOUT.ME") ==================== -->
-  <g class="about-float">
-    <!-- Floating Window Shell with Elevated Shadow -->
-    <g filter="url(#cardShadow)">
-      <g clip-path="url(#aboutWindowClip)">
-        <rect x="326" y="104" width="512" height="282" fill="url(#aboutBlueGrad)" />
-        <rect x="326" y="104" width="512" height="44" fill="#FFFFFF" />
-        <line x1="326" y1="148" x2="838" y2="148" stroke="#1E4984" stroke-width="3" />
-      </g>
-      <rect x="326" y="104" width="512" height="282" rx="16" ry="16" fill="none" stroke="#1E4984" stroke-width="3" />
-    </g>
+  <!-- ==================== 6B. RIGHT WIDGET 2: "MUSIC.EXE" RETRO PLAYER ==================== -->
+  <g filter="url(#widgetShadow)">
+    <g clip-path="url(#musicClip)">
+      <!-- Title Bar (26px tall) -->
+      <rect x="526" y="646" width="248" height="26" fill="url(#titleBarGrad)" />
+      <circle cx="540" cy="659" r="4.2" fill="#FF453A" />
+      <circle cx="553" cy="659" r="4.2" fill="#FBBF24" />
+      <circle cx="566" cy="659" r="4.2" fill="#22C55E" />
+      <text x="658" y="663" text-anchor="middle" class="retro-title" font-size="10.5" letter-spacing="1.5">MUSIC.EXE</text>
+      <line x1="526" y1="672" x2="774" y2="672" stroke="#0F2042" stroke-width="2.2" />
 
-    <!-- WWW.ABOUT.ME Traffic Lights -->
-    <circle cx="352" cy="126" r="7.5" fill="#FF3B30" />
-    <circle cx="374" cy="126" r="7.5" fill="#FFCC00" />
-    <circle cx="396" cy="126" r="7.5" fill="#28CD41" />
+      <!-- Midnight Player Body -->
+      <rect x="526" y="672" width="248" height="158" fill="url(#musicBgGrad)" />
 
-    <!-- WWW.ABOUT.ME Header Text -->
-    <text x="558" y="133" text-anchor="middle" class="retro-title" font-size="21" letter-spacing="2.5">WWW.ABOUT.ME</text>
-
-    <!-- EDIT HERE: Name (1 Line), Contact & Tidy Justified Bio inside Blue Card -->
-    <g transform="translate(348, 178)">
-      <!-- 1-Line Name + Blinking Cursor -->
-      <text x="0" y="6" class="retro-white" font-size="24" font-weight="900" letter-spacing="1.4">NGUYEN HUY HOANG</text>
-      <rect x="242" y="-12" width="11" height="21" fill="#9BD0FF" class="caret-blink" />
-
-      <!-- Role Subtitle -->
-      <text x="0" y="27" class="retro-white" font-size="12" font-weight="700" fill="#A9D6FF">// Software Engineering Student @ HaUI</text>
-
-      <!-- Contact Row 1: GitHub -->
-      <g transform="translate(0, 44)">
-        <circle cx="7" cy="7" r="6.5" fill="none" stroke="#CFE6FF" stroke-width="1.6" />
-        <path d="M4.2 7l2 2 3.8-4" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-        <text x="22" y="11" class="retro-white" font-size="12.5" opacity="0.96">github.com/HuyHoang2277</text>
-      </g>
-
-      <!-- Contact Row 2: Email -->
-      <g transform="translate(0, 65)">
-        <rect x="0.5" y="2" width="13" height="10" rx="1.8" fill="none" stroke="#CFE6FF" stroke-width="1.6" />
-        <path d="M1.2 3l5.8 4.4L12.8 3" fill="none" stroke="#CFE6FF" stroke-width="1.5" stroke-linejoin="round" />
-        <text x="22" y="11" class="retro-white" font-size="12.5" opacity="0.96">huyhoangtkcn2277@gmail.com</text>
-      </g>
-
-      <!-- Contact Row 3: Location -->
-      <g transform="translate(0, 86)">
-        <path d="M7 1C4.2 1 2 3.1 2 5.8c0 3.6 5 7.7 5 7.7s5-4.1 5-7.7C12 3.1 9.8 1 7 1z" fill="none" stroke="#CFE6FF" stroke-width="1.6" />
-        <circle cx="7" cy="5.8" r="1.7" fill="#FFFFFF" />
-        <text x="22" y="11" class="retro-white" font-size="12.5" opacity="0.96">Hanoi / Thai Nguyen, Vietnam</text>
-      </g>
-
-      <!-- Quote + Evenly Balanced Justified Bio (exact 53-char lines for crisp right edge!) -->
-      <text x="0" y="121" class="retro-white" font-size="11.5" font-style="italic" fill="#C7E5FF">"I don't know where I'm going, but I'll keep walking."</text>
-      <text x="0" y="141" class="retro-white" font-size="11.5" opacity="0.95" textLength="364" lengthAdjust="spacing">Software Engineering student at HaUI focusing on Java</text>
-      <text x="0" y="157" class="retro-white" font-size="11.5" opacity="0.95" textLength="364" lengthAdjust="spacing">Spring Boot, Python, JS, Docker and modern databases.</text>
-      <text x="0" y="173" class="retro-white" font-size="11.5" opacity="0.95" textLength="364" lengthAdjust="spacing">Growing step by step through real-world projects, and</text>
-      <text x="0" y="189" class="retro-white" font-size="11.5" opacity="0.95">always excited to learn, build &amp; collaborate!</text>
-    </g>
-
-    <!-- ==================== 7. HAND-DRAWN CHIBI AVATAR + FLOATING CROWN ==================== -->
-    <g transform="translate(684, 124)">
-      <!-- Floating Hand-drawn Yellow Crown -->
-      <g transform="translate(96, -34)">
-        <g class="crown-float" fill="none" stroke="#F6A61F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 34 L12 6 L24 23 L40 4 L39 27 L56 14 L46 42 Z" fill="#FFD166" fill-opacity="0.22" />
-          <path d="M8 38 L44 45" stroke="#FFB703" stroke-width="2.6" />
+      <!-- Spinning Retro Vinyl Disc (Left) -->
+      <g transform="translate(568, 718)">
+        <g class="vinyl-spin">
+          <circle cx="0" cy="0" r="27" fill="#070B14" stroke="#334155" stroke-width="1.4" />
+          <circle cx="0" cy="0" r="22" fill="none" stroke="#1E293B" stroke-width="1" />
+          <circle cx="0" cy="0" r="17" fill="none" stroke="#1E293B" stroke-width="1" />
+          <!-- Rotating gloss reflection arcs -->
+          <path d="M -18 -14 A 23 23 0 0 1 12 -19" fill="none" stroke="#93C5FD" stroke-width="1.6" stroke-linecap="round" opacity="0.45" />
+          <path d="M 18 14 A 23 23 0 0 1 -12 19" fill="none" stroke="#FDE68A" stroke-width="1.6" stroke-linecap="round" opacity="0.4" />
+          <!-- Center warm label + spindle hole -->
+          <circle cx="0" cy="0" r="9.5" fill="#FBBF24" />
+          <circle cx="0" cy="0" r="3" fill="#0B1120" />
+          <circle cx="4.5" cy="-3.5" r="1.2" fill="#0F172A" opacity="0.6" />
         </g>
       </g>
 
-      <!-- White Die-Cut Sticker Halo behind Chibi -->
-      <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
-        <path d="M22 60 C12 42, 20 14, 48 10 C60 6, 78 6, 94 14 C116 20, 124 44, 114 64 C119 72, 116 84, 107 86 C100 100, 86 108, 69 108 C52 108, 37 100, 30 86 C21 84, 18 72, 22 60 Z" />
-        <path d="M4 144 C12 118, 34 106, 69 106 C104 106, 126 118, 134 144 C124 148, 108 150, 96 147 C82 144, 56 144, 42 147 C30 150, 14 148, 4 144 Z" />
+      <!-- Track Info + Animated Equalizer (Right of Vinyl) -->
+      <!-- EDIT HERE: Favorite Song Name & Artist -->
+      <g transform="translate(608, 694)">
+        <circle cx="4" cy="4" r="3" fill="#22C55E" />
+        <text x="12" y="7.5" class="retro-white" font-size="9" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">NOW PLAYING</text>
+
+        <text x="0" y="25" class="retro-white" font-size="13.5" font-weight="900">I Miss You</text>
+        <text x="0" y="40" class="retro-white" font-size="10.5" fill="#94A3B8">Mr. Siro</text>
+
+        <!-- 7-Bar Animated Equalizer (anchored at bottom y=58) -->
+        <g transform="translate(0, 58)">
+          <g transform="translate(0, 0)">  <rect class="eq-1" x="0" y="-12" width="4.5" height="12" rx="1.5" fill="#38BDF8" /></g>
+          <g transform="translate(8, 0)">  <rect class="eq-2" x="0" y="-14" width="4.5" height="14" rx="1.5" fill="#60A5FA" /></g>
+          <g transform="translate(16, 0)"> <rect class="eq-3" x="0" y="-13" width="4.5" height="13" rx="1.5" fill="#818CF8" /></g>
+          <g transform="translate(24, 0)"> <rect class="eq-4" x="0" y="-15" width="4.5" height="15" rx="1.5" fill="#FBBF24" /></g>
+          <g transform="translate(32, 0)"> <rect class="eq-5" x="0" y="-12" width="4.5" height="12" rx="1.5" fill="#F59E0B" /></g>
+          <g transform="translate(40, 0)"> <rect class="eq-6" x="0" y="-14" width="4.5" height="14" rx="1.5" fill="#38BDF8" /></g>
+          <g transform="translate(48, 0)"> <rect class="eq-7" x="0" y="-11" width="4.5" height="11" rx="1.5" fill="#7DD3FC" /></g>
+          <text x="60" y="-2" class="retro-white" font-size="9.5" fill="#FDE68A" font-weight="700">♫ Replay</text>
+        </g>
       </g>
 
-      <!-- Chibi Shoulders -->
-      <path d="M6 143 C14 118, 35 107, 69 107 C103 107, 124 118, 132 143 C122 146, 108 148, 96 145 C82 142, 56 142, 42 145 C30 148, 16 146, 6 143 Z" fill="#FFFFFF" stroke="#111418" stroke-width="3.2" stroke-linejoin="round" />
-      <path d="M47 108 C53 122, 85 122, 91 108" fill="none" stroke="#111418" stroke-width="3" stroke-linecap="round" />
-      <path d="M41 112 C51 130, 87 130, 97 112" fill="none" stroke="#111418" stroke-width="2.2" stroke-linecap="round" />
-      <path d="M27 129 C24 134, 23 139, 24 144" fill="none" stroke="#111418" stroke-width="2.4" stroke-linecap="round" />
-      <path d="M111 129 C114 134, 115 139, 114 144" fill="none" stroke="#111418" stroke-width="2.4" stroke-linecap="round" />
+      <!-- Progress Bar & Timestamps -->
+      <g transform="translate(544, 766)">
+        <rect x="0" y="0" width="212" height="5" rx="2.5" fill="#1E293B" />
+        <rect x="0" y="0" width="134" height="5" rx="2.5" fill="url(#progGrad)" />
+        <circle cx="134" cy="2.5" r="4.5" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5" />
+        <text x="0"   y="17" class="retro-white" font-size="9" fill="#94A3B8">02:14</text>
+        <text x="212" y="17" text-anchor="end" class="retro-white" font-size="9" fill="#94A3B8">04:50</text>
+      </g>
 
-      <!-- Neck -->
-      <path d="M58 101 L58 112 C62 116, 76 116, 80 112 L80 101 Z" fill="#FFFFFF" stroke="#111418" stroke-width="2.8" stroke-linejoin="round" />
+      <!-- Retro Media Controls Row -->
+      <g transform="translate(650, 804)">
+        <!-- Previous Track -->
+        <g transform="translate(-44, 0)" fill="#CBD5E1">
+          <rect x="-8" y="-6" width="2.4" height="12" rx="1" />
+          <polygon points="4,-6 -5,0 4,6" />
+        </g>
+        <!-- Active Pause / Playing Center Circle -->
+        <circle cx="0" cy="0" r="14" fill="#FBBF24" />
+        <rect x="-4.5" y="-5.5" width="3.2" height="11" rx="1" fill="#0F172A" />
+        <rect x="1.3"  y="-5.5" width="3.2" height="11" rx="1" fill="#0F172A" />
+        <!-- Next Track -->
+        <g transform="translate(44, 0)" fill="#CBD5E1">
+          <polygon points="-4,-6 5,0 -4,6" />
+          <rect x="5.6" y="-6" width="2.4" height="12" rx="1" />
+        </g>
+      </g>
+    </g>
+    <rect x="526" y="646" width="248" height="184" rx="10" ry="10" fill="none" stroke="#0F2042" stroke-width="2.4" />
+  </g>
 
-      <!-- Ears -->
-      <path d="M29 68 C21 67, 20 83, 30 85" fill="#FFFFFF" stroke="#111418" stroke-width="3" stroke-linecap="round" />
-      <path d="M109 68 C117 67, 118 83, 108 85" fill="#FFFFFF" stroke="#111418" stroke-width="3" stroke-linecap="round" />
-
-      <!-- Face Contour -->
-      <path d="M30 56 C28 84, 42 106, 69 106 C96 106, 110 84, 108 56 C106 34, 92 26, 69 26 C46 26, 32 34, 30 56 Z" fill="#FFFFFF" stroke="#111418" stroke-width="3.2" />
-
-      <!-- Fluffy Black Chibi Hair -->
-      <path d="M25 66 C16 54, 18 33, 30 22 C36 14, 48 11, 56 12 C64 7, 81 8, 88 14 C102 15, 115 24, 118 39 C121 51, 117 61, 111 67 C110 56, 106 47, 102 45 L97 53 C94 46, 89 41, 84 40 L80 51 C75 43, 68 40, 62 41 L57 52 C53 45, 48 42, 43 43 L39 54 C35 48, 32 49, 29 58 Z" fill="#111418" stroke="#111418" stroke-width="2" stroke-linejoin="round" />
-
-      <!-- Eyebrows, Eyes, Blush, Smile -->
-      <path d="M46 61 Q52 57 58 60" fill="none" stroke="#111418" stroke-width="2.3" stroke-linecap="round" />
-      <path d="M80 60 Q86 57 92 61" fill="none" stroke="#111418" stroke-width="2.3" stroke-linecap="round" />
-      <circle cx="52" cy="71" r="3.1" fill="#111418" />
-      <circle cx="86" cy="71" r="3.1" fill="#111418" />
-      <line x1="40" y1="79" x2="46" y2="79" stroke="#CBD5E1" stroke-width="2.2" stroke-linecap="round" />
-      <line x1="92" y1="79" x2="98" y2="79" stroke="#CBD5E1" stroke-width="2.2" stroke-linecap="round" />
-      <path d="M68 74 Q66 78 69 79" fill="none" stroke="#111418" stroke-width="2" stroke-linecap="round" />
-      <path d="M60 88 Q69 94 78 88" fill="none" stroke="#111418" stroke-width="2.6" stroke-linecap="round" />
+  <!-- ==================== 7. OVERLAPPING FLOATING WINDOW ("WWW.ABOUT.ME") ==================== -->
+  <g class="about-float">
+    <g filter="url(#cardShadow)">
+      <g clip-path="url(#aboutWindowClip)">
+        <rect x="326" y="104" width="512" height="282" fill="url(#aboutNightGrad)" />
+        <circle cx="490" cy="175" r="1.1" fill="#93C5FD" opacity="0.45" />
+        <circle cx="640" cy="210" r="1.2" fill="#FDE68A" opacity="0.4" />
+        <circle cx="672" cy="166" r="1"   fill="#FFFFFF" opacity="0.35" />
+        <circle cx="808" cy="322" r="1.2" fill="#93C5FD" opacity="0.45" />
+        <rect x="326" y="104" width="512" height="44" fill="url(#titleBarGrad)" />
+        <line x1="326" y1="148" x2="838" y2="148" stroke="#0F2042" stroke-width="3" />
+      </g>
+      <rect x="326" y="104" width="512" height="282" rx="16" ry="16" fill="none" stroke="#0F2042" stroke-width="3" />
     </g>
 
-    <!-- ==================== 8. PIXEL CURSOR + CLICK BURST ==================== -->
-    <g transform="translate(744, 356)">
-      <g class="click-burst" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round">
+    <circle cx="352" cy="126" r="7.5" fill="#FF453A" />
+    <circle cx="374" cy="126" r="7.5" fill="#FBBF24" />
+    <circle cx="396" cy="126" r="7.5" fill="#22C55E" />
+
+    <text x="556" y="133" text-anchor="middle" class="retro-title" font-size="21" letter-spacing="2.5">WWW.ABOUT.ME</text>
+
+    <!-- EDIT HERE: Name (1 Line), Portfolio Link, Contact & Tidy Justified Bio -->
+    <g transform="translate(348, 174)">
+      <text x="0" y="6" class="retro-white" font-size="23.5" font-weight="900" letter-spacing="1.3">NGUYEN HUY HOANG</text>
+      <rect x="236" y="-12" width="11" height="21" fill="#FBBF24" class="caret-blink" />
+
+      <text x="0" y="25" class="retro-white" font-size="11.8" font-weight="700" fill="#7DD3FC">// Software Engineering Student @ HaUI</text>
+
+      <!-- Contact Row 1: HD-2D Portfolio -->
+      <g transform="translate(0, 38)">
+        <circle cx="6.5" cy="7" r="5.8" fill="none" stroke="#FBBF24" stroke-width="1.5" />
+        <ellipse cx="6.5" cy="7" rx="2.6" ry="5.8" fill="none" stroke="#FBBF24" stroke-width="1.3" />
+        <line x1="1" y1="7" x2="12" y2="7" stroke="#FBBF24" stroke-width="1.3" />
+        <text x="20" y="10.5" class="retro-white" font-size="12" font-weight="700" fill="#FDE68A">hd2d-portfolio.vercel.app</text>
+      </g>
+
+      <!-- Contact Row 2: GitHub -->
+      <g transform="translate(0, 56)">
+        <circle cx="6.5" cy="7" r="5.8" fill="none" stroke="#93C5FD" stroke-width="1.5" />
+        <path d="M4 7l1.8 1.8 3.4-3.6" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="20" y="10.5" class="retro-white" font-size="12" opacity="0.95">github.com/HuyHoang2277</text>
+      </g>
+
+      <!-- Contact Row 3: Email -->
+      <g transform="translate(0, 74)">
+        <rect x="0.5" y="2.2" width="12" height="9.4" rx="1.6" fill="none" stroke="#93C5FD" stroke-width="1.5" />
+        <path d="M1.2 3.2l5.3 4.1 5.3-4.1" fill="none" stroke="#93C5FD" stroke-width="1.4" stroke-linejoin="round" />
+        <text x="20" y="10.5" class="retro-white" font-size="12" opacity="0.95">huyhoangtkcn2277@gmail.com</text>
+      </g>
+
+      <!-- Contact Row 4: Location -->
+      <g transform="translate(0, 92)">
+        <path d="M6.5 1.2C4 1.2 2 3.1 2 5.6c0 3.3 4.5 7 4.5 7s4.5-3.7 4.5-7C11 3.1 9 1.2 6.5 1.2z" fill="none" stroke="#93C5FD" stroke-width="1.5" />
+        <circle cx="6.5" cy="5.6" r="1.5" fill="#FFFFFF" />
+        <text x="20" y="10.5" class="retro-white" font-size="12" opacity="0.95">Hanoi / Thai Nguyen, Vietnam</text>
+      </g>
+
+      <!-- Quote + Evenly Balanced Justified Bio -->
+      <text x="0" y="126" class="retro-white" font-size="11.5" font-style="italic" fill="#FDE68A">"I don't know where I'm going, but I'll keep walking."</text>
+      <text x="0" y="145" class="retro-white" font-size="11.5" opacity="0.94" textLength="364" lengthAdjust="spacing">Software Engineering student at HaUI focusing on Java</text>
+      <text x="0" y="161" class="retro-white" font-size="11.5" opacity="0.94" textLength="364" lengthAdjust="spacing">Spring Boot, Python, JS, Docker and modern databases.</text>
+      <text x="0" y="177" class="retro-white" font-size="11.5" opacity="0.94" textLength="364" lengthAdjust="spacing">Growing step by step through real-world projects, and</text>
+      <text x="0" y="193" class="retro-white" font-size="11.5" opacity="0.94">always excited to learn, build &amp; collaborate!</text>
+    </g>
+
+    <!-- ==================== 8. FRAMED LANTERNS PORTRAIT PHOTO ==================== -->
+    <g transform="translate(694, 114)">
+      <g transform="rotate(2 65 85)" filter="url(#photoShadow)">
+        <rect x="0" y="0" width="130" height="170" rx="10" ry="10" fill="#FFFFFF" stroke="#0F2042" stroke-width="2.6" />
+        <g clip-path="url(#photoClip)">
+          <image x="5" y="5" width="120" height="160" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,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" />
+        </g>
+        <rect x="5" y="5" width="120" height="160" rx="6" ry="6" fill="none" stroke="#0F172A" stroke-opacity="0.18" stroke-width="1" />
+      </g>
+
+      <g transform="translate(124, -10)">
+        <g class="sparkle-float">
+          <path d="M 8 0 L 10 6 L 16 8 L 10 10 L 8 16 L 6 10 L 0 8 L 6 6 Z" fill="#FBBF24" />
+          <path d="M 22 14 L 23.2 17.5 L 26.8 18.8 L 23.2 20 L 22 23.5 L 20.8 20 L 17.2 18.8 L 20.8 17.5 Z" fill="#FDE68A" />
+        </g>
+      </g>
+    </g>
+
+    <!-- ==================== 9. PIXEL CURSOR + CLICK BURST ==================== -->
+    <g transform="translate(746, 356)">
+      <g class="click-burst" stroke="#FDE68A" stroke-width="3.2" stroke-linecap="round">
         <line x1="-10" y1="-2" x2="-19" y2="-4" />
         <line x1="-4"  y1="-11" x2="-9" y2="-20" />
         <line x1="8"   y1="-12" x2="11" y2="-21" />
       </g>
       <g class="cursor-move" filter="url(#cursorShadow)">
-        <path d="M0 0 L0 36 L9 27 L16 40 L23 36 L16 23 L29 23 Z" fill="#FFFFFF" stroke="#111827" stroke-width="3.5" stroke-linejoin="miter" />
+        <path d="M0 0 L0 36 L9 27 L16 40 L23 36 L16 23 L29 23 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="miter" />
       </g>
     </g>
   </g>
 
   <!-- Subtle outer rounded frame stroke -->
-  <rect x="1" y="1" width="878" height="886" rx="17" ry="17" fill="none" stroke="#224E8C" stroke-opacity="0.35" stroke-width="2" />
+  <rect x="1" y="1" width="878" height="886" rx="17" ry="17" fill="none" stroke="#60A5FA" stroke-opacity="0.32" stroke-width="2" />
 </svg>

@@ -1,30 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 56" width="212" height="56" role="img" aria-label="Projects and Repositories">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 54" width="184" height="54" role="img" aria-label="Projects and Repositories">
   <title>Projects — Repositories</title>
   <style>
     .btn-txt {
       font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
-      font-size: 14.5px;
+      font-size: 13.5px;
       font-weight: 900;
-      letter-spacing: 1.4px;
-      fill: #224E8C;
+      letter-spacing: 1px;
+      fill: #0F2042;
     }
     .arrow-glide {
-      animation: nudge 1.8s ease-in-out 0.3s infinite;
+      animation: nudge 1.8s ease-in-out 0.5s infinite;
     }
     @keyframes nudge {
       0%, 100% { transform: translateX(0px); }
-      50%      { transform: translateX(4px); }
+      50%      { transform: translateX(3.5px); }
     }
   </style>
-  <rect x="2" y="8" width="202" height="44" rx="10" fill="#152A47" opacity="0.9" />
-  <rect x="6" y="4" width="202" height="44" rx="10" fill="#FFFFFF" stroke="#224E8C" stroke-width="3" />
-  <!-- Retro Folder Icon -->
-  <g transform="translate(22, 15)">
-    <path d="M1 4 C1 2.3 2.3 1 4 1 L9.5 1 L12 4 L21 4 C22.7 4 24 5.3 24 7 L24 19 C24 20.7 22.7 22 21 22 L4 22 C2.3 22 1 20.7 1 19 Z" fill="#FFCC00" stroke="#111827" stroke-width="2.2" stroke-linejoin="round" />
-    <line x1="2" y1="9" x2="23" y2="9" stroke="#111827" stroke-width="1.8" />
+  <rect x="2" y="7" width="174" height="43" rx="10" fill="#040814" opacity="0.88" />
+  <rect x="6" y="3" width="174" height="43" rx="10" fill="#FFFFFF" stroke="#0F2042" stroke-width="2.8" />
+  <g transform="translate(18, 14)">
+    <path d="M1 4 C1 2.3 2.3 1 4 1 L9 1 L11.5 4 L20 4 C21.6 4 23 5.3 23 7 L23 18 C23 19.6 21.6 21 20 21 L4 21 C2.3 21 1 19.6 1 18 Z" fill="#FBBF24" stroke="#0F172A" stroke-width="2" stroke-linejoin="round" />
+    <line x1="2" y1="8.5" x2="22" y2="8.5" stroke="#0F172A" stroke-width="1.6" />
   </g>
-  <text x="58" y="31" class="btn-txt">PROJECTS</text>
-  <g transform="translate(174, 20)">
-    <path class="arrow-glide" d="M0 0 L7 6 L0 12" fill="none" stroke="#224E8C" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="50" y="29" class="btn-txt">PROJECTS</text>
+  <g transform="translate(154, 19)">
+    <path class="arrow-glide" d="M0 0 L6 5.5 L0 11" fill="none" stroke="#1D56A8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
   </g>
 </svg>

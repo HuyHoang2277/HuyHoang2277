@@ -1,33 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 56" width="212" height="56" role="img" aria-label="GitHub Profile">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 54" width="184" height="54" role="img" aria-label="GitHub Profile">
   <title>GitHub — HuyHoang2277</title>
   <style>
     .btn-txt {
       font-family: 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
-      font-size: 14.5px;
+      font-size: 13.5px;
       font-weight: 900;
-      letter-spacing: 1.4px;
-      fill: #FFFFFF;
+      letter-spacing: 1.1px;
+      fill: #0F2042;
     }
     .arrow-glide {
-      animation: nudge 1.8s ease-in-out infinite;
+      animation: nudge 1.8s ease-in-out 0.25s infinite;
     }
     @keyframes nudge {
       0%, 100% { transform: translateX(0px); }
-      50%      { transform: translateX(4px); }
+      50%      { transform: translateX(3.5px); }
     }
   </style>
-  <!-- Hard retro shadow -->
-  <rect x="2" y="8" width="202" height="44" rx="10" fill="#152A47" opacity="0.9" />
-  <!-- Blue Retro OS Button -->
-  <rect x="6" y="4" width="202" height="44" rx="10" fill="#2563B5" stroke="#1B3E70" stroke-width="3" />
-  <!-- Top gloss strip -->
-  <rect x="12" y="8" width="190" height="5" rx="2.5" fill="#FFFFFF" opacity="0.16" />
-  <!-- GitHub Icon -->
-  <g transform="translate(22, 13)">
-    <path d="M12 1.5c-5.8 0-10.5 4.7-10.5 10.5 0 4.64 3.01 8.58 7.18 9.97.52.1.72-.22.72-.5v-1.79c-2.92.64-3.54-1.41-3.54-1.41-.48-1.21-1.17-1.53-1.17-1.53-.95-.65.07-.64.07-.64 1.06.07 1.61 1.08 1.61 1.08.94 1.61 2.46 1.15 3.06.88.1-.68.37-1.15.67-1.41-2.33-.26-4.79-1.17-4.79-5.2 0-1.15.41-2.09 1.08-2.83-.11-.26-.47-1.33.1-2.78 0 0 .88-.28 2.89 1.08a10.07 10.07 0 0 1 5.26 0c2-1.36 2.88-1.08 2.88-1.08.57 1.45.21 2.52.1 2.78.68.74 1.08 1.68 1.08 2.83 0 4.04-2.46 4.94-4.8 5.19.38.33.72.97.72 1.95v2.89c0 .28.19.61.72.5 4.17-1.39 7.18-5.33 7.18-9.97 0-5.8-4.7-10.5-10.5-10.5z" fill="#FFFFFF" />
+  <rect x="2" y="7" width="174" height="43" rx="10" fill="#040814" opacity="0.88" />
+  <rect x="6" y="3" width="174" height="43" rx="10" fill="#FFFFFF" stroke="#0F2042" stroke-width="2.8" />
+  <g transform="translate(19, 13)">
+    <path d="M11 1.2c-5.4 0-9.8 4.4-9.8 9.8 0 4.33 2.81 8.01 6.7 9.31.49.09.67-.21.67-.47v-1.67c-2.73.59-3.3-1.31-3.3-1.31-.45-1.13-1.09-1.43-1.09-1.43-.89-.61.07-.6.07-.6.99.07 1.51 1.01 1.51 1.01.88 1.5 2.3 1.07 2.86.82.09-.64.34-1.07.63-1.31-2.18-.24-4.47-1.09-4.47-4.85 0-1.07.38-1.95 1.01-2.64-.1-.25-.44-1.24.09-2.59 0 0 .82-.26 2.7 1.01a9.4 9.4 0 0 1 4.91 0c1.87-1.27 2.69-1.01 2.69-1.01.53 1.35.2 2.34.1 2.59.63.69 1.01 1.57 1.01 2.64 0 3.77-2.3 4.61-4.48 4.84.35.31.67.91.67 1.82v2.7c0 .26.18.57.67.47 3.89-1.3 6.7-4.98 6.7-9.31 0-5.4-4.4-9.8-9.8-9.8z" fill="#0F172A" />
   </g>
-  <text x="58" y="31" class="btn-txt">GITHUB</text>
-  <g transform="translate(174, 20)">
-    <path class="arrow-glide" d="M0 0 L7 6 L0 12" fill="none" stroke="#9BD0FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="52" y="29" class="btn-txt">GITHUB</text>
+  <g transform="translate(154, 19)">
+    <path class="arrow-glide" d="M0 0 L6 5.5 L0 11" fill="none" stroke="#1D56A8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
   </g>
 </svg>
